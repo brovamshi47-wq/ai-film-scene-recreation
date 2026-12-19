@@ -1,3 +1,5 @@
+<p align="center"><img src="docs/img/banner.jpg" alt="AI Film Scene Recreation" width="100%"></p>
+
 # AI Film Scene Recreation
 
 How I rebuilt a full movie battle scene as real 3D in Blender with AI: Claude as the director, GPT-6.3 Astra agents as the
@@ -7,6 +9,12 @@ in about three days.
 This repo is not a pile of code. It is the **workflow**: what I used, the order I did things in, the rules the agents must
 follow, and the checks that made the result look like a film instead of AI slop. Give it to your own agent and it will walk
 you through it.
+
+<p align="center"><img src="docs/img/gallery.jpg" alt="Frames from the final render" width="100%"></p>
+
+| 3 days | 13,154 soldiers | ~$13 cloud render | 0 AI video generators |
+|:---:|:---:|:---:|:---:|
+| start to final cut | in one shot | about 5.5 hours on rented GPUs | every frame is real 3D in Blender |
 
 ## Use it
 1. Download or clone this repo.
@@ -37,9 +45,17 @@ The agent reads the guide, checks your PC, tells you what to install, and then r
 | `docs/08_sound.md` | Cinema sound design with real recordings |
 | `templates/` | Agent rules, prompt skeleton, shot list, log formats |
 
+## From clay to final
+Every shot is checked as a grey clay render first (timing, cameras, motion), and only then rendered with the full film look.
+
+<p align="center"><img src="docs/img/clay_vs_final.jpg" alt="Clay check vs final render" width="100%"></p>
+
 ## The one thing that matters most
 **The reference.** Everything that looks good in my scene looks good because the agents had a real reference to measure
 against, enough data, and rules they could not break. Shots without a reference were always the weakest.
+
+## Credits
+All images are frames from my own render. Helicopter model: Mi-24D Hind by Ashley Aslett (CC BY 4.0).
 
 ## License
 MIT (see LICENSE). This repo contains no film footage, no paid assets and no models; bring your own.
