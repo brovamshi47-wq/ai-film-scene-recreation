@@ -1,0 +1,45 @@
+# AI Film Scene Recreation
+
+How I rebuilt a full movie battle scene as real 3D in Blender with AI: Claude as the director, GPT-6.3 Astra agents as the
+builders. 19 shots, a photoreal hero, thousands of soldiers, a desert storm, film grade, cloud render and full sound design,
+in about three days.
+
+This repo is not a pile of code. It is the **workflow**: what I used, the order I did things in, the rules the agents must
+follow, and the checks that made the result look like a film instead of AI slop. Give it to your own agent and it will walk
+you through it.
+
+## Use it
+1. Download or clone this repo.
+2. Open Claude (Code tab) or Codex with Astra in the folder.
+3. Say:
+   > Read AGENT_GUIDE.md and help me recreate my scene. Ask me for my reference video first, then tell me what I need.
+
+The agent reads the guide, checks your PC, tells you what to install, and then runs the stages one by one with you.
+
+## What you need
+- A Windows/Linux PC with an NVIDIA GPU (12 GB VRAM worked for everything except the final render)
+- Blender 5.x
+- Claude (Code tab) and/or Codex CLI with GPT-6.3 Astra
+- A reference video (a film scene, your own footage, or a clip you made with any video / diffusion model)
+- Optional: Unreal Engine for MetaHuman, an open-source video-to-motion tool, rented cloud GPUs for the final render
+
+## What's inside
+| File | What it is |
+|---|---|
+| `AGENT_GUIDE.md` | The main file your agent follows: roles, stages, checkpoints, rules |
+| `docs/01_setup.md` | Tools and how to get them installed by your agent |
+| `docs/02_breakdown.md` | Turning the reference into shots, frames and numbers |
+| `docs/03_characters.md` | Ultra-realistic characters (MetaHuman to Blender) |
+| `docs/04_motion.md` | Motion from video + hand fixes = the hybrid |
+| `docs/05_world.md` | Props, terrain, crowds, running several agents at once |
+| `docs/06_film_look.md` | Light, film grade, grain, atmosphere, clean renders |
+| `docs/07_checks_and_render.md` | Stills, clay, 1-fps checks, cloud render, final assembly |
+| `docs/08_sound.md` | Cinema sound design with real recordings |
+| `templates/` | Agent rules, prompt skeleton, shot list, log formats |
+
+## The one thing that matters most
+**The reference.** Everything that looks good in my scene looks good because the agents had a real reference to measure
+against, enough data, and rules they could not break. Shots without a reference were always the weakest.
+
+## License
+MIT (see LICENSE). This repo contains no film footage, no paid assets and no models; bring your own.
