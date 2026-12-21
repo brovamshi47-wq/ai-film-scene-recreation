@@ -1,0 +1,44 @@
+{
+  "frames": 240,
+  "seconds": 10.0,
+  "format": "H.264 360x640 24fps + AAC",
+  "min_luma": 65.6661558109834,
+  "min_frame_change": 0.2916602809706258,
+  "lufs": -16.008203503882005,
+  "peak": 0.7396342754364014,
+  "blender": "5.3.1 Cycles CPU, 4 threads, 5 samples",
+  "blender_stages": [
+    {
+      "stage": "scene",
+      "requested": 0,
+      "wall_seconds": 4.098,
+      "cpu_seconds": 4.997,
+      "peak_rss_kib": 332180,
+      "exit": 0
+    },
+    {
+      "stage": "render",
+      "requested": 240,
+      "wall_seconds": 220.042,
+      "cpu_seconds": 818.339,
+      "peak_rss_kib": 444892,
+      "exit": 0
+    },
+    {
+      "stage": "edit",
+      "requested": 0,
+      "wall_seconds": 1.395,
+      "cpu_seconds": 1.582,
+      "peak_rss_kib": 342088,
+      "exit": 0
+    }
+  ],
+  "measurement": "Linux wait4 child process. Wall clock includes Blender startup and scene load. Peak RSS is process memory in KiB. Encoding, tests and exploratory previews excluded.",
+  "output_sizes_bytes": {
+    "Astronaut.mp4": 4343969,
+    "Astronaut.blend": 7791001,
+    "Astronaut.srt": 231
+  },
+  "png_frames_bytes": 108302950,
+  "frames_per_second_rendered": 1.0907008661982713
+}
