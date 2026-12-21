@@ -1,0 +1,9 @@
+# Assets and licensing
+
+The procedural sets, animation, generated score, scripts, and studio rig controls are supplied under the repository MIT license. No external film, voice recording, brand, or creator likeness is included in the demonstration.
+
+* **Human meshes** use MakeHuman Community MPFB2 assets from [commit 30c159e](https://github.com/makehumancommunity/mpfb2/tree/30c159e4632ce72a6c0c6ec9650987cf432608cc/src/mpfb/data). The base OBJ, two adult shape targets, standard Mixamo-compatible joint definitions and weight data use [CC0](assets/LICENSE.ASSETS.md). These are MPFB data assets. No Adobe characters or animation clips were imported. The clothing, accessories, eyes, controls and procedural movements are built by the scripts. The anatomy diagram is schematic and unsuitable for clinical use.
+* **Planet imagery** derives from NASA Blue Marble Next Generation via basemap-data, with procedural cloud cover. See [NASA media usage](https://www.nasa.gov/nasa-brand-center/images-and-media/). No endorsement is implied.
+* **English synthesis** uses the [LJ Speech high model](https://github.com/k2-fsa/sherpa-onnx/releases/tag/tts-models). The model card identifies the [LJ Speech dataset](https://keithito.com/LJ-Speech-Dataset/) as public domain. This is a stock voice. No voice cloning is used.
+* **Local recognition** uses [Sherpa ONNX models](https://github.com/k2-fsa/sherpa-onnx/releases/tag/asr-models), specifically Zipformer Small English (Apache 2.0 model card) and Whisper Tiny multilingual (OpenAI Whisper, MIT). Model archives download on demand with pinned SHA-256 digests. They and the TTS engine are separate dependencies and are not bundled with the release. Python packages and Blender keep their own licenses.
+* **Typography** uses DejaVu Sans Bold and Noto Sans system fonts. No font binaries are redistributed. Use only recordings, footage and photos you can lawfully process and share.

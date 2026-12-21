@@ -1,0 +1,110 @@
+name: AI Film Studio
+on:
+  workflow_dispatch:
+    inputs:
+      mode:
+        description: Production mode
+        type: choice
+        options: [short, story, image, video, voice]
+      text:
+        description: "Topic (gravity, water, heart) or spoken script. Public inputs only."
+        type: string
+        default: ""
+      image:
+        description: "Public reference photo under films/ or raw.githubusercontent.com URL"
+        type: string
+      video:
+        description: "Public reference clip under films/ or raw.githubusercontent.com URL"
+        type: string
+      voice:
+        description: "PUBLIC recording only. MP3, WAV or M4A path under films/ or public raw URL."
+        type: string
+      language:
+        description: Language (hi and te require narration)
+        type: choice
+        options: [en, hi, te]
+      duration:
+        description: Seconds (voice overrides this)
+        type: choice
+        options: ['30', '10', '15', '60']
+      fps:
+        type: choice
+        options: ['24', '30']
+      resolution:
+        description: Width in pixels
+        type: choice
+        options: ['360', '720', '1080']
+      style:
+        type: choice
+        options: [cinematic, natural]
+      subtitles:
+        type: choice
+        options: ['on', 'off']
+      music:
+        type: choice
+        options: ['on', 'off']
+      person:
+        type: choice
+        options: [female, male]
+      outfit:
+        type: choice
+        options: [coral, blue, lab, green]
+      delivery:
+        description: "Test keeps results ephemeral. Publish creates a PUBLIC release."
+        type: choice
+        options: [test, publish]
+permissions:
+  contents: write
+concurrency:
+  group: cpu-film-studio
+  cancel-in-progress: false
+jobs:
+  produce:
+    if: github.event.repository.private == false && github.ref == 'refs/heads/main' && github.actor == github.repository_owner
+    runs-on: ubuntu-24.04
+    timeout-minutes: 75
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065
+        with:
+          python-version: '3.11'
+      - name: Prepare CPU tools on a standard public Linux runner
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y --no-install-recommends ffmpeg fonts-dejavu-core fonts-noto-core libegl1 libegl-mesa0 libgl1-mesa-dri libxxf86vm1 libxkbcommon0 libsm6 libportaudio2
+          python -m pip install --no-cache-dir -r studio2/requirements.txt
+          python studio2/test_studio2.py
+      - name: Produce and verify the film
+        env:
+          MODE: ${{ inputs.mode }}
+          SCRIPT: ${{ inputs.text }}
+          IMG: ${{ inputs.image }}
+          VIDEO: ${{ inputs.video }}
+          VOICE: ${{ inputs.voice }}
+          SPEECH: ${{ inputs.language }}
+          LENGTH: ${{ inputs.duration }}
+          FPS: ${{ inputs.fps }}
+          RES: ${{ inputs.resolution }}
+          STYLE: ${{ inputs.style }}
+          SUBS: ${{ inputs.subtitles }}
+          MUSIC: ${{ inputs.music }}
+          PERSON: ${{ inputs.person }}
+          OUTFIT: ${{ inputs.outfit }}
+          OPENBLAS_NUM_THREADS: '2'
+          LIBGL_ALWAYS_SOFTWARE: '1'
+        run: |
+          set -euo pipefail
+          python studio2/produce.py --mode="$MODE" --text="$SCRIPT" --image="$IMG" --video="$VIDEO" --voice="$VOICE" --language="$SPEECH" --duration="$LENGTH" --fps="$FPS" --resolution="$RES" --style="$STYLE" --subtitles="$SUBS" --music="$MUSIC" --person="$PERSON" --outfit="$OUTFIT"
+          cd build/production
+          cat "check-$RES.json" >> "$GITHUB_STEP_SUMMARY"
+          sha256sum ./*.mp4 Studio.blend Captions.srt Transcript.txt Storyboard.jpg Words.json check-*.json runs.jsonl > SHA256SUMS
+          sha256sum --check SHA256SUMS
+      - name: Publish verified public files only
+        if: inputs.delivery == 'publish'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          cd build/production
+          gh release create "studio-$GITHUB_RUN_ID-$GITHUB_RUN_ATTEMPT" --target "$GITHUB_SHA" --title "AI Film Studio · $GITHUB_RUN_NUMBER" --notes "CPU render. See the attached verification report and SHA256SUMS." ./*.mp4 Studio.blend Captions.srt Transcript.txt Storyboard.jpg Words.json check-*.json runs.jsonl SHA256SUMS
