@@ -2,6 +2,8 @@
 
 # AI Film Scene Recreation
 
+[Run the CPU Film Studio](studio/README.md) to create an original 10-second astronaut Short with narration, subtitles and an editable Blender project.
+
 How I rebuilt a full movie battle scene as real 3D in Blender with AI: Claude as the director, GPT-6.3 Astra agents as the
 builders. 19 shots, a photoreal hero, thousands of soldiers, a desert storm, film grade, cloud render and full sound design,
 in about three days.

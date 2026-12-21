@@ -1,0 +1,47 @@
+name: Film Studio
+on:
+  workflow_dispatch:
+    inputs:
+      mode:
+        type: choice
+        options: [short, story, video, image]
+        default: short
+        required: true
+      stage:
+        type: choice
+        options: [board, preview, film]
+        default: preview
+        required: true
+      narration:
+        description: English sentences (empty for astronaut demo)
+        type: string
+      reference:
+        description: File name in runner's film-input folder, for video or image only
+        type: string
+permissions:
+  contents: read
+jobs:
+  render:
+    if: github.ref == 'refs/heads/main' && github.actor == github.repository_owner
+    runs-on: [self-hosted, linux, film-cpu]
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          persist-credentials: false
+      - name: Make film on existing CPU hardware
+        env:
+          MODE: ${{ inputs.mode }}
+          STAGE: ${{ inputs.stage }}
+          SCRIPT: ${{ inputs.narration }}
+          REF: ${{ inputs.reference }}
+        shell: bash
+        run: |
+          set -eu
+          if [[ -f /workspace/.film-bin/activate ]]; then . /workspace/.film-bin/activate; fi
+          args=(--mode "$MODE" --stage "$STAGE" --text "$SCRIPT" --out "$HOME/film-output/$GITHUB_RUN_ID")
+          if [[ $MODE == video || $MODE == image ]]; then
+            [[ $REF =~ ^[a-zA-Z0-9_-]+\.(mp4|mov|png|jpg|webp)$ ]]
+            args+=(--reference "$HOME/film-input/$REF")
+          fi
+          python studio/film.py "${args[@]}"
