@@ -53,8 +53,16 @@ CARDS={
 ('anatomy','The blood returns through veins, completing the circuit.')])}
 
 def research(out,topic,duration,online=False):
+    if 'ballpoint' in topic.lower():
+        if duration!=15:raise ValueError('Choose 15 seconds for the ballpoint lesson')
+        report=dict(topic=topic,card='ballpoint',scope='Mechanical model. No live literature retrieval.',
+            assumptions='Ball rolling without slip during straight stroke. Ink film and clearances exaggerated. The cutaway, rotating highlights and flow tracers are explanatory graphics. No fluid simulation.',
+            principle='A ball retained in a socket takes ink from the supply and transfers it to the writing surface as it turns.',
+            radius_scene_units=.5,angle_radians_per_unit=2.)
+        (out/'Research.json').write_text(json.dumps(report,indent=2))
+        return json.loads((HERE/'ballpoint.json').read_text())
     key=next((k for k in CARDS if k in topic.lower()),None)
-    if not key:raise ValueError('Reviewed lessons cover gravity, water and heart. Use story mode for other reviewed scripts.')
+    if not key:raise ValueError('Reviewed lessons cover gravity, water, heart and ballpoint (15 seconds). Use story mode for other reviewed scripts.')
     url,lines=CARDS[key]
     report=dict(topic=topic,card=key,source=url,scope='Curated card. No live general fact checking.')
     if key=='gravity':

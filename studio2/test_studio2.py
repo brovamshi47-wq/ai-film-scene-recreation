@@ -15,6 +15,28 @@ class StudioTests(unittest.TestCase):
             self.assertAlmostEqual(report['radial_gap_m'],.42394,4)
             self.assertAlmostEqual(report['speed_m_s'],465.1,1)
             with self.assertRaises(ValueError):research(Path(d),'unverified topic',15)
+    def test_ballpoint(self):
+        with tempfile.TemporaryDirectory() as d:
+            lesson=research(Path(d),'ballpoint',15)
+            self.assertEqual([k for k,_ in lesson],['stroke','socket','feed','roll','transfer','signature'])
+            report=json.loads(Path(d,'Research.json').read_text())
+            self.assertEqual(report['radius_scene_units']*report['angle_radians_per_unit'],1)
+            with self.assertRaises(ValueError):research(Path(d),'ballpoint',30)
+
+    def test_benchmark(self):
+        import cv2
+        from benchmark import benchmark
+        with tempfile.TemporaryDirectory() as d:
+            path=Path(d)/'cut.avi'
+            output=Path(d)/'private'
+            writer=cv2.VideoWriter(str(path),cv2.VideoWriter_fourcc(*'MJPG'),24,(90,160))
+            for f in range(48):writer.write(np.full((160,90,3),35 if f<24 else 220,np.uint8))
+            writer.release()
+            result=benchmark(path,output,speech=False)
+            self.assertEqual(result['cut_frames'],[24])
+            self.assertTrue((output/'storyboard.jpg').exists())
+            self.assertIsNone(result['median_motion_per_s'])
+
     def test_privacy(self):
         with patch.dict(os.environ,GITHUB_ACTIONS='true'):
             for name in ['https://localhost/voice','/etc/passwd','https://raw.githubusercontent.com/voice?token=private']:

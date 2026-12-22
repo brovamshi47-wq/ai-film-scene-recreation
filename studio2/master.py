@@ -41,6 +41,18 @@ def audio(out,plan,music=True):
         if row['kind']=='return':
             v=np.maximum(u-.944,0)
             effects[k:k+len(u)]+=.14*np.sin(2*np.pi*(100*v-60*v*v))*np.exp(-14*v)
+    if plan[0]['kind']=='stroke':
+        cues={r['word'].lower().strip('.,'):r['time'] for row in plan for r in row['words']}
+        # A paper rasp under the writing and the short click of the moving shell.
+        fiber=rng.normal(size=len(t))
+        rasp=gaussian_filter1d(fiber,2)-gaussian_filter1d(fiber,7)
+        lift=(plan[-1]['start']-1+.79*(plan[-1]['end']-plan[-1]['start']))/plan[-1]['fps']
+        for start,end in [(0,(plan[1]['start']-1)/plan[1]['fps']),(cues['write'],lift)]:
+            env=np.clip(np.minimum(t-start,end-t)*24,0,1)
+            effects+=.047*rasp*env*(.65+.24*np.sin(12*t)+.11*np.cos(19*t))
+        for start,hz in [(cues['inside']+.24,1320),(lift,880)]:
+            v=np.maximum(t-start,0)
+            effects+=.062*np.sin(2*np.pi*hz*v)*np.exp(-23*v)
     mix=voice+score+effects
     meter=pyln.Meter(RATE)
     mix*=10**((-16-meter.integrated_loudness(mix))/20)
@@ -106,6 +118,9 @@ def frame(out,w,f,row,groups,lang,subs,style):
     if style=='cinematic':
         image=cv2.convertScaleAbs(image,alpha=1.055,beta=-5)
     a=matte(w) if subs else 1.
+    if row['kind'] in ('stroke','socket','feed','roll','transfer','signature') and subs:
+        # Keep the contact patch clear during the macro rack focus.
+        a=.56+.44*(a[::-1] if kind=='feed' else a)
     image=Image.fromarray(np.clip(image[:,:,::-1]*a*row.get('gain',1),0,255).astype('uint8'))
     d=ImageDraw.Draw(image)
     k=w/360
@@ -149,7 +164,7 @@ def frame(out,w,f,row,groups,lang,subs,style):
             active=max(j for j,g in enumerate(group) if g['frame']<=f)
             for j,(g,width) in enumerate(zip(group,lengths)):
                 selected=active==j
-                label(x+width/2,518-(2 if selected and f-g['frame']<3 else 0),g['word'],pt,
+                label(x+width/2,(116 if kind=='feed' else 518)-(2 if selected and f-g['frame']<3 else 0),g['word'],pt,
                       amber if selected else 'white',1.5,lang)
                 x+=width+pad
     return image

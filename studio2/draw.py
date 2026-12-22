@@ -9,6 +9,9 @@ out=Path(sys.argv[1]).resolve()
 width=int(sys.argv[2]); height=width*16//9
 fps=int(sys.argv[3])
 plan=json.loads((out/'beats.json').read_text())
+if plan[0]['kind']=='stroke':
+    import pen as world
+    from optics import MacroRenderer as Renderer
 start=time.monotonic()
 file=out/'Gravity.blend'
 if not file.exists() or 'build' in sys.argv[4:]: world.build(out,plan,width,height,fps)

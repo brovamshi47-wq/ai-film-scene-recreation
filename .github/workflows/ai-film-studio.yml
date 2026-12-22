@@ -7,7 +7,7 @@ on:
         type: choice
         options: [short, story, image, video, voice]
       text:
-        description: "Topic (gravity, water, heart) or spoken script. Public inputs only."
+        description: "Topic (gravity, water, heart, ballpoint at 15s) or spoken script. Public inputs only."
         type: string
         default: ""
       image:

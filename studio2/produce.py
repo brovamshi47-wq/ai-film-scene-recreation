@@ -74,6 +74,8 @@ def plan_film(args,out,voice,reference):
         beats=[(select(t,i),t) for i,t in enumerate(words)]
     if args.mode=='voice' and not voice:raise ValueError('A voice file is required. No voice is synthesized here.')
     rows=timeline(out,beats,args.duration,args.fps,voice,args.language)
+    if rows[0].get("kind")=="stroke":
+        for row in rows:row.pop("heard",None)
     annotate(rows)
     for i,row in enumerate(rows):
         row.update(lesson=args.mode=='short' and not voice and 'gravity' in (args.text or 'gravity').lower() and args.duration==30,
@@ -102,7 +104,7 @@ def process(args,out):
     ref=local(args.image if args.mode=='image' else args.video,out,'reference-input')
     spec={k:v for k,v in vars(args).items() if k not in ('voice','image','video','out','resolution','subtitles','music','style','stage')}
     sig=hashlib.sha256(json.dumps(spec,sort_keys=True).encode())
-    for p in [*sorted(HERE.glob('*.py')),*sorted((HERE/'assets').glob('*')),voice,ref]:
+    for p in [*sorted(HERE.glob('*.py')),*sorted(HERE.glob('*.json')),*sorted((HERE/'assets').glob('*')),voice,ref]:
         if p and p.is_file():sig.update(p.read_bytes())
     ident=sig.hexdigest()
     state=out/'checkpoint.json'
@@ -116,7 +118,7 @@ def process(args,out):
         last.pop('failed',None)
         save(state,last)
     if shutil.disk_usage(out).free < 3*1024**3:raise RuntimeError('Less than 3 GiB free')
-    assets(out)
+    if not (args.mode=="short" and not voice and "ballpoint" in args.text.lower()):assets(out)
     try:
         if 'plan' in last['done'] and all((out/n).exists() for n in ['beats.json','voice.wav','envelope.wav']):
             rows=json.loads((out/'beats.json').read_text())
