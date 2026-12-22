@@ -1,0 +1,529 @@
+[
+  {
+    "kind": "offer",
+    "start": 1,
+    "words": [
+      {
+        "word": "If",
+        "time": 0.063,
+        "recognized": true
+      },
+      {
+        "word": "you",
+        "time": 0.183,
+        "recognized": true
+      },
+      {
+        "word": "accidentally",
+        "time": 0.383,
+        "recognized": true
+      },
+      {
+        "word": "swallowed",
+        "time": 1.063,
+        "recognized": true
+      }
+    ],
+    "end": 28,
+    "text": "If you accidentally swallowed"
+  },
+  {
+    "kind": "chew",
+    "start": 29,
+    "words": [
+      {
+        "word": "a",
+        "time": 1.503,
+        "recognized": true
+      },
+      {
+        "word": "piece",
+        "time": 1.663,
+        "recognized": true
+      },
+      {
+        "word": "of",
+        "time": 1.863,
+        "recognized": true
+      },
+      {
+        "word": "chewing",
+        "time": 2.023,
+        "recognized": true
+      },
+      {
+        "word": "gum,",
+        "time": 2.463,
+        "recognized": true
+      }
+    ],
+    "end": 67,
+    "text": "a piece of chewing gum,"
+  },
+  {
+    "kind": "gulp",
+    "start": 68,
+    "words": [
+      {
+        "word": "would",
+        "time": 2.843,
+        "recognized": true
+      },
+      {
+        "word": "it",
+        "time": 3.043,
+        "recognized": true
+      },
+      {
+        "word": "really",
+        "time": 3.243,
+        "recognized": true
+      },
+      {
+        "word": "stay",
+        "time": 3.683,
+        "recognized": true
+      },
+      {
+        "word": "inside",
+        "time": 3.963,
+        "recognized": true
+      },
+      {
+        "word": "your",
+        "time": 4.283,
+        "recognized": true
+      }
+    ],
+    "end": 107,
+    "text": "would it really stay inside your"
+  },
+  {
+    "kind": "myth",
+    "start": 108,
+    "words": [
+      {
+        "word": "stomach",
+        "time": 4.523,
+        "recognized": true
+      },
+      {
+        "word": "for",
+        "time": 4.883,
+        "recognized": true
+      },
+      {
+        "word": "seven",
+        "time": 5.123,
+        "recognized": true
+      },
+      {
+        "word": "years?",
+        "time": 5.563,
+        "recognized": true
+      }
+    ],
+    "end": 148,
+    "text": "stomach for seven years?"
+  },
+  {
+    "kind": "esophagus",
+    "start": 149,
+    "words": [
+      {
+        "word": "As",
+        "time": 6.213,
+        "recognized": true
+      },
+      {
+        "word": "the",
+        "time": 6.413,
+        "recognized": true
+      },
+      {
+        "word": "gum",
+        "time": 6.653,
+        "recognized": true
+      },
+      {
+        "word": "enters",
+        "time": 6.933,
+        "recognized": true
+      },
+      {
+        "word": "your",
+        "time": 7.293,
+        "recognized": true
+      },
+      {
+        "word": "stomach,",
+        "time": 7.533,
+        "recognized": true
+      }
+    ],
+    "end": 192,
+    "text": "As the gum enters your stomach,"
+  },
+  {
+    "kind": "stomach",
+    "start": 193,
+    "words": [
+      {
+        "word": "powerful",
+        "time": 8.093,
+        "recognized": true
+      },
+      {
+        "word": "acids",
+        "time": 8.653,
+        "recognized": true
+      },
+      {
+        "word": "begin",
+        "time": 9.133,
+        "recognized": true
+      },
+      {
+        "word": "breaking",
+        "time": 9.453,
+        "recognized": true
+      },
+      {
+        "word": "down",
+        "time": 9.893,
+        "recognized": true
+      },
+      {
+        "word": "its",
+        "time": 10.133,
+        "recognized": true
+      },
+      {
+        "word": "digestible",
+        "time": 10.333,
+        "recognized": true
+      },
+      {
+        "word": "ingredients.",
+        "time": 10.973,
+        "recognized": true
+      }
+    ],
+    "end": 281,
+    "text": "powerful acids begin breaking down its digestible ingredients."
+  },
+  {
+    "kind": "base",
+    "start": 282,
+    "words": [
+      {
+        "word": "But",
+        "time": 11.743,
+        "recognized": true
+      },
+      {
+        "word": "the",
+        "time": 11.983,
+        "recognized": true
+      },
+      {
+        "word": "rubbery",
+        "time": 12.223,
+        "recognized": true
+      },
+      {
+        "word": "gum",
+        "time": 12.783,
+        "recognized": true
+      },
+      {
+        "word": "base",
+        "time": 13.063,
+        "recognized": false
+      },
+      {
+        "word": "is",
+        "time": 13.383,
+        "recognized": true
+      },
+      {
+        "word": "resistant",
+        "time": 13.583,
+        "recognized": true
+      },
+      {
+        "word": "to",
+        "time": 14.183,
+        "recognized": true
+      },
+      {
+        "word": "digestion.",
+        "time": 14.303,
+        "recognized": true
+      }
+    ],
+    "end": 362,
+    "text": "But the rubbery gum base is resistant to digestion."
+  },
+  {
+    "kind": "exit",
+    "start": 363,
+    "words": [
+      {
+        "word": "So",
+        "time": 15.183,
+        "recognized": true
+      },
+      {
+        "word": "instead",
+        "time": 15.663,
+        "recognized": true
+      },
+      {
+        "word": "of",
+        "time": 15.943,
+        "recognized": true
+      },
+      {
+        "word": "dissolving,",
+        "time": 16.063,
+        "recognized": true
+      },
+      {
+        "word": "it",
+        "time": 16.743,
+        "recognized": true
+      }
+    ],
+    "end": 403,
+    "text": "So instead of dissolving, it"
+  },
+  {
+    "kind": "bowel",
+    "start": 404,
+    "words": [
+      {
+        "word": "travels",
+        "time": 17.023,
+        "recognized": true
+      },
+      {
+        "word": "through",
+        "time": 17.543,
+        "recognized": true
+      },
+      {
+        "word": "your",
+        "time": 17.743,
+        "recognized": true
+      },
+      {
+        "word": "intestines,",
+        "time": 17.903,
+        "recognized": true
+      }
+    ],
+    "end": 447,
+    "text": "travels through your intestines,"
+  },
+  {
+    "kind": "wave",
+    "start": 448,
+    "words": [
+      {
+        "word": "pushed",
+        "time": 18.663,
+        "recognized": true
+      },
+      {
+        "word": "along",
+        "time": 19.023,
+        "recognized": true
+      },
+      {
+        "word": "by",
+        "time": 19.423,
+        "recognized": true
+      },
+      {
+        "word": "contracting",
+        "time": 19.583,
+        "recognized": true
+      },
+      {
+        "word": "muscles.",
+        "time": 20.223,
+        "recognized": true
+      }
+    ],
+    "end": 499,
+    "text": "pushed along by contracting muscles."
+  },
+  {
+    "kind": "colon",
+    "start": 500,
+    "words": [
+      {
+        "word": "Eventually,",
+        "time": 20.8336,
+        "recognized": true
+      },
+      {
+        "word": "it",
+        "time": 21.5536,
+        "recognized": true
+      },
+      {
+        "word": "leaves",
+        "time": 21.7136,
+        "recognized": true
+      },
+      {
+        "word": "your",
+        "time": 22.0336,
+        "recognized": true
+      },
+      {
+        "word": "body",
+        "time": 22.2336,
+        "recognized": true
+      },
+      {
+        "word": "with",
+        "time": 22.5536,
+        "recognized": true
+      },
+      {
+        "word": "other",
+        "time": 22.7136,
+        "recognized": true
+      },
+      {
+        "word": "waste,",
+        "time": 22.9936,
+        "recognized": false
+      }
+    ],
+    "end": 562,
+    "text": "Eventually, it leaves your body with other waste,"
+  },
+  {
+    "kind": "days",
+    "start": 563,
+    "words": [
+      {
+        "word": "usually",
+        "time": 23.4736,
+        "recognized": true
+      },
+      {
+        "word": "within",
+        "time": 23.9536,
+        "recognized": true
+      },
+      {
+        "word": "a",
+        "time": 24.2336,
+        "recognized": true
+      },
+      {
+        "word": "few",
+        "time": 24.3536,
+        "recognized": true
+      },
+      {
+        "word": "days.",
+        "time": 24.5936,
+        "recognized": true
+      }
+    ],
+    "end": 604,
+    "text": "usually within a few days."
+  },
+  {
+    "kind": "shake",
+    "start": 605,
+    "words": [
+      {
+        "word": "So",
+        "time": 25.2336,
+        "recognized": true
+      },
+      {
+        "word": "no,",
+        "time": 25.7136,
+        "recognized": true
+      },
+      {
+        "word": "that",
+        "time": 26.2736,
+        "recognized": true
+      },
+      {
+        "word": "piece",
+        "time": 26.5536,
+        "recognized": true
+      }
+    ],
+    "end": 644,
+    "text": "So no, that piece"
+  },
+  {
+    "kind": "smile",
+    "start": 645,
+    "words": [
+      {
+        "word": "of",
+        "time": 26.8336,
+        "recognized": true
+      },
+      {
+        "word": "gum",
+        "time": 26.9936,
+        "recognized": true
+      },
+      {
+        "word": "won't",
+        "time": 27.3536,
+        "recognized": true
+      },
+      {
+        "word": "be",
+        "time": 27.6736,
+        "recognized": true
+      },
+      {
+        "word": "living",
+        "time": 27.8336,
+        "recognized": true
+      },
+      {
+        "word": "inside",
+        "time": 28.1536,
+        "recognized": true
+      },
+      {
+        "word": "you",
+        "time": 28.5136,
+        "recognized": true
+      },
+      {
+        "word": "for",
+        "time": 28.7136,
+        "recognized": true
+      },
+      {
+        "word": "seven",
+        "time": 28.9536,
+        "recognized": true
+      },
+      {
+        "word": "years.",
+        "time": 29.3536,
+        "recognized": true
+      }
+    ],
+    "end": 720,
+    "text": "of gum won't be living inside you for seven years."
+  }
+]

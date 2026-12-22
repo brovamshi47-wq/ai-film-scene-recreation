@@ -1,0 +1,22 @@
+{
+  "width": 360,
+  "height": 640,
+  "fps": 24,
+  "frames": 720,
+  "duration": 30.0,
+  "av_end_difference_ms": 0.0,
+  "audio_alignment_samples": 0,
+  "caption_rounding_max_ms": 20.333,
+  "recognized_words": 81,
+  "caption_words": 83,
+  "min_luma": 96.496875,
+  "identical_downsampled_pairs": 0,
+  "lufs": -16.345579278127342,
+  "oversampled_peak": 0.9716233611106873,
+  "source": {
+    "source_peak": 0.5716432332992554,
+    "source_full_scale_samples": 0,
+    "duration": 30.0
+  },
+  "master_seconds": 7.886930610000491
+}

@@ -1,0 +1,135 @@
+{
+  "master": {
+    "width": 720,
+    "height": 1280,
+    "fps": 24,
+    "frames": 720,
+    "duration": 30.0,
+    "av_end_difference_ms": 0.0,
+    "audio_alignment_samples": 0,
+    "caption_rounding_max_ms": 20.333,
+    "recognized_words": 81,
+    "caption_words": 83,
+    "min_luma": 96.53566176470588,
+    "identical_downsampled_pairs": 0,
+    "lufs": -16.345579278127342,
+    "oversampled_peak": 0.9716233611106873,
+    "source": {
+      "source_peak": 0.5716432332992554,
+      "source_full_scale_samples": 0,
+      "duration": 30.0
+    },
+    "master_seconds": 23.063275977998273
+  },
+  "frames_on_disk": 720,
+  "voice_samples_preserved": 1440000,
+  "removed_silence_samples": 28291,
+  "voice_mix_lag_samples_per_3s": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+  ],
+  "srt_cues": 31,
+  "words": 83,
+  "highest_within_shot_changes": [
+    [
+      18.596689814814816,
+      397
+    ],
+    [
+      18.225254629629628,
+      396
+    ],
+    [
+      18.07976851851852,
+      395
+    ],
+    [
+      18.03527777777778,
+      398
+    ],
+    [
+      17.063680555555557,
+      394
+    ]
+  ],
+  "rigs": {
+    "Character": {
+      "bones": 52,
+      "morphs": 16,
+      "mesh_vertices": 13380,
+      "evaluated_vertices": 53514,
+      "camera_markers": 7,
+      "frames": 720
+    },
+    "Walk": {
+      "bones": 52,
+      "morphs": 16,
+      "mesh_vertices": 13380,
+      "evaluated_vertices": 53514,
+      "camera_markers": 1,
+      "frames": 48
+    },
+    "Studio": {
+      "bones": 52,
+      "morphs": 16,
+      "mesh_vertices": 13380,
+      "evaluated_vertices": 53514,
+      "camera_markers": 14,
+      "frames": 720,
+      "caption_strips": 31,
+      "animation_checks": [
+        "opening",
+        "blink",
+        "cheek",
+        "jaw",
+        "swallow",
+        "smile",
+        "contraction"
+      ]
+    }
+  },
+  "walk": {
+    "frames": 48,
+    "max_support_ankle_step_m": 2.913358032109909e-07
+  },
+  "renders": [
+    {
+      "internal_width": 720,
+      "mode": "proof",
+      "width": 360,
+      "frames": 16,
+      "elapsed": 9.08966103000057,
+      "cpu": 19.733238,
+      "rss_kib": 864808,
+      "device": "llvmpipe (LLVM 19.1.7, 256 bits)"
+    },
+    {
+      "internal_width": 720,
+      "mode": "proof",
+      "width": 360,
+      "frames": 16,
+      "elapsed": 8.509660352003266,
+      "cpu": 18.954387,
+      "rss_kib": 869964,
+      "device": "llvmpipe (LLVM 19.1.7, 256 bits)"
+    },
+    {
+      "internal_width": 1080,
+      "mode": "master",
+      "width": 720,
+      "frames": 720,
+      "elapsed": 217.23679904200253,
+      "cpu": 649.5332520000001,
+      "rss_kib": 869280,
+      "device": "llvmpipe (LLVM 19.1.7, 256 bits)"
+    }
+  ]
+}

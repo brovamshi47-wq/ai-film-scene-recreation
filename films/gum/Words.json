@@ -1,0 +1,500 @@
+[
+  {
+    "word": "If",
+    "time": 0.063,
+    "recognized": true,
+    "frame": 3
+  },
+  {
+    "word": "you",
+    "time": 0.183,
+    "recognized": true,
+    "frame": 5
+  },
+  {
+    "word": "accidentally",
+    "time": 0.383,
+    "recognized": true,
+    "frame": 10
+  },
+  {
+    "word": "swallowed",
+    "time": 1.063,
+    "recognized": true,
+    "frame": 27
+  },
+  {
+    "word": "a",
+    "time": 1.503,
+    "recognized": true,
+    "frame": 37
+  },
+  {
+    "word": "piece",
+    "time": 1.663,
+    "recognized": true,
+    "frame": 41
+  },
+  {
+    "word": "of",
+    "time": 1.863,
+    "recognized": true,
+    "frame": 46
+  },
+  {
+    "word": "chewing",
+    "time": 2.023,
+    "recognized": true,
+    "frame": 50
+  },
+  {
+    "word": "gum,",
+    "time": 2.463,
+    "recognized": true,
+    "frame": 60
+  },
+  {
+    "word": "would",
+    "time": 2.843,
+    "recognized": true,
+    "frame": 69
+  },
+  {
+    "word": "it",
+    "time": 3.043,
+    "recognized": true,
+    "frame": 74
+  },
+  {
+    "word": "really",
+    "time": 3.243,
+    "recognized": true,
+    "frame": 79
+  },
+  {
+    "word": "stay",
+    "time": 3.683,
+    "recognized": true,
+    "frame": 89
+  },
+  {
+    "word": "inside",
+    "time": 3.963,
+    "recognized": true,
+    "frame": 96
+  },
+  {
+    "word": "your",
+    "time": 4.283,
+    "recognized": true,
+    "frame": 104
+  },
+  {
+    "word": "stomach",
+    "time": 4.523,
+    "recognized": true,
+    "frame": 110
+  },
+  {
+    "word": "for",
+    "time": 4.883,
+    "recognized": true,
+    "frame": 118
+  },
+  {
+    "word": "seven",
+    "time": 5.123,
+    "recognized": true,
+    "frame": 124
+  },
+  {
+    "word": "years?",
+    "time": 5.563,
+    "recognized": true,
+    "frame": 135
+  },
+  {
+    "word": "As",
+    "time": 6.213,
+    "recognized": true,
+    "frame": 150
+  },
+  {
+    "word": "the",
+    "time": 6.413,
+    "recognized": true,
+    "frame": 155
+  },
+  {
+    "word": "gum",
+    "time": 6.653,
+    "recognized": true,
+    "frame": 161
+  },
+  {
+    "word": "enters",
+    "time": 6.933,
+    "recognized": true,
+    "frame": 167
+  },
+  {
+    "word": "your",
+    "time": 7.293,
+    "recognized": true,
+    "frame": 176
+  },
+  {
+    "word": "stomach,",
+    "time": 7.533,
+    "recognized": true,
+    "frame": 182
+  },
+  {
+    "word": "powerful",
+    "time": 8.093,
+    "recognized": true,
+    "frame": 195
+  },
+  {
+    "word": "acids",
+    "time": 8.653,
+    "recognized": true,
+    "frame": 209
+  },
+  {
+    "word": "begin",
+    "time": 9.133,
+    "recognized": true,
+    "frame": 220
+  },
+  {
+    "word": "breaking",
+    "time": 9.453,
+    "recognized": true,
+    "frame": 228
+  },
+  {
+    "word": "down",
+    "time": 9.893,
+    "recognized": true,
+    "frame": 238
+  },
+  {
+    "word": "its",
+    "time": 10.133,
+    "recognized": true,
+    "frame": 244
+  },
+  {
+    "word": "digestible",
+    "time": 10.333,
+    "recognized": true,
+    "frame": 249
+  },
+  {
+    "word": "ingredients.",
+    "time": 10.973,
+    "recognized": true,
+    "frame": 264
+  },
+  {
+    "word": "But",
+    "time": 11.743,
+    "recognized": true,
+    "frame": 283
+  },
+  {
+    "word": "the",
+    "time": 11.983,
+    "recognized": true,
+    "frame": 289
+  },
+  {
+    "word": "rubbery",
+    "time": 12.223,
+    "recognized": true,
+    "frame": 294
+  },
+  {
+    "word": "gum",
+    "time": 12.783,
+    "recognized": true,
+    "frame": 308
+  },
+  {
+    "word": "base",
+    "time": 13.063,
+    "recognized": false,
+    "frame": 315
+  },
+  {
+    "word": "is",
+    "time": 13.383,
+    "recognized": true,
+    "frame": 322
+  },
+  {
+    "word": "resistant",
+    "time": 13.583,
+    "recognized": true,
+    "frame": 327
+  },
+  {
+    "word": "to",
+    "time": 14.183,
+    "recognized": true,
+    "frame": 341
+  },
+  {
+    "word": "digestion.",
+    "time": 14.303,
+    "recognized": true,
+    "frame": 344
+  },
+  {
+    "word": "So",
+    "time": 15.183,
+    "recognized": true,
+    "frame": 365
+  },
+  {
+    "word": "instead",
+    "time": 15.663,
+    "recognized": true,
+    "frame": 377
+  },
+  {
+    "word": "of",
+    "time": 15.943,
+    "recognized": true,
+    "frame": 384
+  },
+  {
+    "word": "dissolving,",
+    "time": 16.063,
+    "recognized": true,
+    "frame": 387
+  },
+  {
+    "word": "it",
+    "time": 16.743,
+    "recognized": true,
+    "frame": 403
+  },
+  {
+    "word": "travels",
+    "time": 17.023,
+    "recognized": true,
+    "frame": 410
+  },
+  {
+    "word": "through",
+    "time": 17.543,
+    "recognized": true,
+    "frame": 422
+  },
+  {
+    "word": "your",
+    "time": 17.743,
+    "recognized": true,
+    "frame": 427
+  },
+  {
+    "word": "intestines,",
+    "time": 17.903,
+    "recognized": true,
+    "frame": 431
+  },
+  {
+    "word": "pushed",
+    "time": 18.663,
+    "recognized": true,
+    "frame": 449
+  },
+  {
+    "word": "along",
+    "time": 19.023,
+    "recognized": true,
+    "frame": 458
+  },
+  {
+    "word": "by",
+    "time": 19.423,
+    "recognized": true,
+    "frame": 467
+  },
+  {
+    "word": "contracting",
+    "time": 19.583,
+    "recognized": true,
+    "frame": 471
+  },
+  {
+    "word": "muscles.",
+    "time": 20.223,
+    "recognized": true,
+    "frame": 486
+  },
+  {
+    "word": "Eventually,",
+    "time": 20.8336,
+    "recognized": true,
+    "frame": 501
+  },
+  {
+    "word": "it",
+    "time": 21.5536,
+    "recognized": true,
+    "frame": 518
+  },
+  {
+    "word": "leaves",
+    "time": 21.7136,
+    "recognized": true,
+    "frame": 522
+  },
+  {
+    "word": "your",
+    "time": 22.0336,
+    "recognized": true,
+    "frame": 530
+  },
+  {
+    "word": "body",
+    "time": 22.2336,
+    "recognized": true,
+    "frame": 535
+  },
+  {
+    "word": "with",
+    "time": 22.5536,
+    "recognized": true,
+    "frame": 542
+  },
+  {
+    "word": "other",
+    "time": 22.7136,
+    "recognized": true,
+    "frame": 546
+  },
+  {
+    "word": "waste,",
+    "time": 22.9936,
+    "recognized": false,
+    "frame": 553
+  },
+  {
+    "word": "usually",
+    "time": 23.4736,
+    "recognized": true,
+    "frame": 564
+  },
+  {
+    "word": "within",
+    "time": 23.9536,
+    "recognized": true,
+    "frame": 576
+  },
+  {
+    "word": "a",
+    "time": 24.2336,
+    "recognized": true,
+    "frame": 583
+  },
+  {
+    "word": "few",
+    "time": 24.3536,
+    "recognized": true,
+    "frame": 585
+  },
+  {
+    "word": "days.",
+    "time": 24.5936,
+    "recognized": true,
+    "frame": 591
+  },
+  {
+    "word": "So",
+    "time": 25.2336,
+    "recognized": true,
+    "frame": 607
+  },
+  {
+    "word": "no,",
+    "time": 25.7136,
+    "recognized": true,
+    "frame": 618
+  },
+  {
+    "word": "that",
+    "time": 26.2736,
+    "recognized": true,
+    "frame": 632
+  },
+  {
+    "word": "piece",
+    "time": 26.5536,
+    "recognized": true,
+    "frame": 638
+  },
+  {
+    "word": "of",
+    "time": 26.8336,
+    "recognized": true,
+    "frame": 645
+  },
+  {
+    "word": "gum",
+    "time": 26.9936,
+    "recognized": true,
+    "frame": 649
+  },
+  {
+    "word": "won't",
+    "time": 27.3536,
+    "recognized": true,
+    "frame": 657
+  },
+  {
+    "word": "be",
+    "time": 27.6736,
+    "recognized": true,
+    "frame": 665
+  },
+  {
+    "word": "living",
+    "time": 27.8336,
+    "recognized": true,
+    "frame": 669
+  },
+  {
+    "word": "inside",
+    "time": 28.1536,
+    "recognized": true,
+    "frame": 677
+  },
+  {
+    "word": "you",
+    "time": 28.5136,
+    "recognized": true,
+    "frame": 685
+  },
+  {
+    "word": "for",
+    "time": 28.7136,
+    "recognized": true,
+    "frame": 690
+  },
+  {
+    "word": "seven",
+    "time": 28.9536,
+    "recognized": true,
+    "frame": 696
+  },
+  {
+    "word": "years.",
+    "time": 29.3536,
+    "recognized": true,
+    "frame": 705
+  }
+]

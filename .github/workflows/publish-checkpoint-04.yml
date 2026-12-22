@@ -1,0 +1,28 @@
+name: Publish verified Checkpoint 04
+on: workflow_dispatch
+permissions:
+  contents: write
+jobs:
+  release:
+    if: github.event.repository.private == false && github.ref == 'refs/heads/main' && github.actor == github.repository_owner
+    timeout-minutes: 8
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          persist-credentials: false
+      - name: Verify assets and publish once
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          cd films/gum
+          sha256sum --check SHA256SUMS
+          mapfile -t assets < <(cut -c 67- SHA256SUMS)
+          zip -q -0 Chewing-Gum-Studio.zip "${assets[@]}" SHA256SUMS
+          unzip -tq Chewing-Gum-Studio.zip
+          sha256sum Chewing-Gum-Studio.zip > Chewing-Gum-Studio.zip.sha256
+          gh release create gum-v4.0 --target "$GITHUB_SHA" \
+            --title "Checkpoint 04 · What happens when you swallow chewing gum?" \
+            --notes-file RELEASE.md "${assets[@]}" SHA256SUMS \
+            Chewing-Gum-Studio.zip Chewing-Gum-Studio.zip.sha256

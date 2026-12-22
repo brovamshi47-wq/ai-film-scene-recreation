@@ -2,6 +2,14 @@
 
 # AI Film Scene Recreation
 
+## Checkpoint 04 · What happens when you swallow chewing gum?
+
+[Download the 720p film](https://github.com/brovamshi47-wq/ai-film-scene-recreation/releases/download/gum-v4.0/Film.mp4) · [Mobile MP4](https://github.com/brovamshi47-wq/ai-film-scene-recreation/releases/download/gum-v4.0/Mobile.mp4) · [Complete production ZIP](https://github.com/brovamshi47-wq/ai-film-scene-recreation/releases/download/gum-v4.0/Chewing-Gum-Studio.zip) · [All release files](https://github.com/brovamshi47-wq/ai-film-scene-recreation/releases/tag/gum-v4.0)
+
+This 30-second Short follows a piece of gum through the digestive tract. The [project guide](studio4/README.md) covers the reusable character, animation, cutaways and [verification report](films/gum/Verification.json).
+
+[![Frames from the finished Short](films/gum/Review.jpg)](films/gum/Film.mp4)
+
 ## Checkpoint 03 · Inside a ballpoint pen
 
 [Watch the original 15-second Short](https://github.com/brovamshi47-wq/ai-film-scene-recreation/releases/download/ballpoint-v3.0/Film.mp4) · [Get the project](https://github.com/brovamshi47-wq/ai-film-scene-recreation/releases/tag/ballpoint-v3.0) · [Benchmark report](films/ballpoint/BENCHMARK.md) · [Android and recovery guide](films/ballpoint/README.md)
