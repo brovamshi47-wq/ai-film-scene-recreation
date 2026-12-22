@@ -1,0 +1,43 @@
+1
+00:00:00,054 --> 00:00:01,254
+Your pen is painting
+
+2
+00:00:01,254 --> 00:00:02,245
+with a ball.
+
+3
+00:00:02,245 --> 00:00:03,768
+Look inside the tip.
+
+4
+00:00:03,768 --> 00:00:04,648
+Ink from the tube
+
+5
+00:00:04,648 --> 00:00:06,332
+coats one side.
+
+6
+00:00:06,332 --> 00:00:07,772
+As you write, friction
+
+7
+00:00:07,772 --> 00:00:09,166
+spins the ball.
+
+8
+00:00:09,166 --> 00:00:10,366
+It rolls fresh ink
+
+9
+00:00:10,366 --> 00:00:11,632
+onto the paper,
+
+10
+00:00:11,632 --> 00:00:13,072
+turning one tiny dot
+
+11
+00:00:13,072 --> 00:00:15,000
+into a continuous line.

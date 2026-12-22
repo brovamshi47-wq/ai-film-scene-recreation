@@ -1,0 +1,238 @@
+{
+  "fish": {
+    "frames": 775,
+    "fps": 29.97002997002997,
+    "duration": 25.859166666666667,
+    "median_luma_levels": [
+      27.0,
+      74.0,
+      187.0
+    ],
+    "median_luma_span": 150.0,
+    "valid_intervals": 40,
+    "intervals": 153,
+    "median_motion_per_s": [
+      0.18716578465344386,
+      0.300365374645398
+    ],
+    "asr_tokens": 72,
+    "composition_changes_s": [
+      0.734,
+      3.904,
+      4.805,
+      7.241,
+      9.643,
+      11.144,
+      13.514,
+      14.748,
+      17.384,
+      19.119,
+      22.956,
+      24.458
+    ],
+    "detector_spikes_s": [
+      22.923
+    ],
+    "changes_per_second": 0.46405207695530276,
+    "median_change_word_distance_s": 0.07250000000000001
+  },
+  "egg": {
+    "frames": 1094,
+    "fps": 29.97002997002997,
+    "duration": 36.50313333333333,
+    "median_luma_levels": [
+      8.0,
+      76.0,
+      199.0
+    ],
+    "median_luma_span": 183.0,
+    "valid_intervals": 88,
+    "intervals": 216,
+    "median_motion_per_s": [
+      0.16805416787615432,
+      0.2567826414810723
+    ],
+    "asr_tokens": 101,
+    "composition_changes_s": [
+      0.767,
+      2.302,
+      5.806,
+      10.043,
+      10.978,
+      14.514,
+      15.716,
+      16.85,
+      20.587,
+      21.288,
+      23.857,
+      24.992,
+      26.159,
+      29.062,
+      29.93,
+      31.899,
+      33.2,
+      34.501,
+      35.302
+    ],
+    "detector_spikes_s": [
+      33.166,
+      34.601
+    ],
+    "changes_per_second": 0.5205032627336101,
+    "median_change_word_distance_s": 0.058
+  },
+  "taxi": {
+    "frames": 1453,
+    "fps": 29.97002997002997,
+    "duration": 48.481766666666665,
+    "median_luma_levels": [
+      29.0,
+      114.0,
+      175.0
+    ],
+    "median_luma_span": 146.0,
+    "valid_intervals": 138,
+    "intervals": 285,
+    "median_motion_per_s": [
+      0.05709308063698106,
+      0.1259404131649723
+    ],
+    "asr_tokens": 129,
+    "composition_changes_s": [
+      0.601,
+      1.902,
+      4.371,
+      5.305,
+      6.106,
+      9.309,
+      10.31,
+      11.278,
+      12.145,
+      13.046,
+      14.514,
+      15.916,
+      18.886,
+      20.721,
+      21.955,
+      24.524,
+      25.359,
+      26.36,
+      27.127,
+      28.862,
+      31.265,
+      33.567,
+      35.569,
+      40.173,
+      40.974,
+      42.476,
+      43.544,
+      44.611,
+      45.846,
+      46.813
+    ],
+    "detector_spikes_s": [
+      9.376,
+      18.986,
+      25.325,
+      31.365,
+      35.669
+    ],
+    "changes_per_second": 0.6187893317969023,
+    "median_change_word_distance_s": 0.0805
+  },
+  "gravity": {
+    "frames": 720,
+    "fps": 24.0,
+    "duration": 30.0,
+    "median_luma_levels": [
+      27.0,
+      120.5,
+      191.5
+    ],
+    "median_luma_span": 156.0,
+    "valid_intervals": 149,
+    "intervals": 171,
+    "median_motion_per_s": [
+      0.05368861488056739,
+      0.04745810735367686
+    ],
+    "asr_tokens": 72,
+    "composition_changes_s": [
+      3.208,
+      5.458,
+      7.792,
+      11.042,
+      16.0,
+      19.083,
+      23.042,
+      27.625
+    ],
+    "detector_spikes_s": [
+      3.333,
+      5.375,
+      7.708,
+      11.0,
+      16.083,
+      19.208,
+      23.167,
+      27.75
+    ],
+    "changes_per_second": 0.26666666666666666,
+    "median_change_word_distance_s": 0.066,
+    "editorial_cuts_s": [
+      3.333,
+      5.375,
+      7.708,
+      11.0,
+      16.083,
+      19.208,
+      23.167,
+      27.75
+    ],
+    "median_shot_s": 3.2916666666666665
+  },
+  "ink": {
+    "frames": 360,
+    "fps": 24.0,
+    "duration": 15.0,
+    "median_luma_levels": [
+      58.0,
+      114.0,
+      201.0
+    ],
+    "median_luma_span": 142.0,
+    "valid_intervals": 54,
+    "intervals": 84,
+    "median_motion_per_s": [
+      0.10432819126408097,
+      0.15792205509395169
+    ],
+    "asr_tokens": 40,
+    "composition_changes_s": [
+      3.042,
+      3.75,
+      9.0,
+      9.958,
+      11.625,
+      13.417
+    ],
+    "detector_spikes_s": [
+      2.208,
+      3.042,
+      3.708,
+      6.208,
+      9.125,
+      11.583
+    ],
+    "changes_per_second": 0.4,
+    "median_change_word_distance_s": 0.101,
+    "editorial_cuts_s": [
+      2.208,
+      3.708,
+      6.208,
+      9.125,
+      11.583
+    ],
+    "median_shot_s": 2.4791666666666665
+  }
+}

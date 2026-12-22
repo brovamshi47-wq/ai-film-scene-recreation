@@ -1,0 +1,280 @@
+[
+  {
+    "kind": "stroke",
+    "text": "Your pen is painting with a ball.",
+    "start": 1,
+    "words": [
+      {
+        "word": "Your",
+        "time": 0.05408333333333333,
+        "recognized": true
+      },
+      {
+        "word": "pen",
+        "time": 0.2940833333333333,
+        "recognized": true
+      },
+      {
+        "word": "is",
+        "time": 0.4940833333333333,
+        "recognized": true
+      },
+      {
+        "word": "painting",
+        "time": 0.7340833333333334,
+        "recognized": true
+      },
+      {
+        "word": "with",
+        "time": 1.2540833333333332,
+        "recognized": true
+      },
+      {
+        "word": "a",
+        "time": 1.4140833333333334,
+        "recognized": true
+      },
+      {
+        "word": "ball.",
+        "time": 1.7329833333333333,
+        "recognized": false
+      }
+    ],
+    "end": 53,
+    "motion": "float",
+    "lesson": false,
+    "person": "female",
+    "outfit": "coral",
+    "talk": false
+  },
+  {
+    "kind": "socket",
+    "text": "Look inside the tip.",
+    "start": 54,
+    "words": [
+      {
+        "word": "Look",
+        "time": 2.2449791666666665,
+        "recognized": false
+      },
+      {
+        "word": "inside",
+        "time": 2.6049791666666664,
+        "recognized": false
+      },
+      {
+        "word": "the",
+        "time": 2.9649791666666667,
+        "recognized": true
+      },
+      {
+        "word": "tip.",
+        "time": 3.2697791666666665,
+        "recognized": false
+      }
+    ],
+    "end": 89,
+    "motion": "float",
+    "lesson": false,
+    "person": "female",
+    "outfit": "coral",
+    "talk": false
+  },
+  {
+    "kind": "feed",
+    "text": "Ink from the tube coats one side.",
+    "start": 90,
+    "words": [
+      {
+        "word": "Ink",
+        "time": 3.7677916666666667,
+        "recognized": true
+      },
+      {
+        "word": "from",
+        "time": 4.047791666666667,
+        "recognized": true
+      },
+      {
+        "word": "the",
+        "time": 4.207791666666667,
+        "recognized": true
+      },
+      {
+        "word": "tube",
+        "time": 4.427791666666667,
+        "recognized": false
+      },
+      {
+        "word": "coats",
+        "time": 4.6477916666666665,
+        "recognized": true
+      },
+      {
+        "word": "one",
+        "time": 5.167791666666666,
+        "recognized": true
+      },
+      {
+        "word": "side.",
+        "time": 5.487791666666666,
+        "recognized": true
+      }
+    ],
+    "end": 149,
+    "motion": "float",
+    "lesson": false,
+    "person": "female",
+    "outfit": "coral",
+    "talk": false
+  },
+  {
+    "kind": "roll",
+    "text": "As you write, friction spins the ball.",
+    "start": 150,
+    "words": [
+      {
+        "word": "As",
+        "time": 6.332375,
+        "recognized": true
+      },
+      {
+        "word": "you",
+        "time": 6.532375,
+        "recognized": true
+      },
+      {
+        "word": "write,",
+        "time": 6.772375,
+        "recognized": true
+      },
+      {
+        "word": "friction",
+        "time": 7.212375,
+        "recognized": true
+      },
+      {
+        "word": "spins",
+        "time": 7.772375,
+        "recognized": true
+      },
+      {
+        "word": "the",
+        "time": 8.292375,
+        "recognized": true
+      },
+      {
+        "word": "ball.",
+        "time": 8.532375,
+        "recognized": true
+      }
+    ],
+    "end": 219,
+    "motion": "float",
+    "lesson": false,
+    "person": "female",
+    "outfit": "coral",
+    "talk": false
+  },
+  {
+    "kind": "transfer",
+    "text": "It rolls fresh ink onto the paper,",
+    "start": 220,
+    "words": [
+      {
+        "word": "It",
+        "time": 9.1656875,
+        "recognized": true
+      },
+      {
+        "word": "rolls",
+        "time": 9.3256875,
+        "recognized": true
+      },
+      {
+        "word": "fresh",
+        "time": 9.725687500000001,
+        "recognized": true
+      },
+      {
+        "word": "ink",
+        "time": 10.045687500000001,
+        "recognized": false
+      },
+      {
+        "word": "onto",
+        "time": 10.3656875,
+        "recognized": false
+      },
+      {
+        "word": "the",
+        "time": 10.6856875,
+        "recognized": true
+      },
+      {
+        "word": "paper,",
+        "time": 10.9256875,
+        "recognized": true
+      }
+    ],
+    "end": 278,
+    "motion": "float",
+    "lesson": false,
+    "person": "female",
+    "outfit": "coral",
+    "talk": false
+  },
+  {
+    "kind": "signature",
+    "text": "turning one tiny dot into a continuous line.",
+    "start": 279,
+    "words": [
+      {
+        "word": "turning",
+        "time": 11.632208333333333,
+        "recognized": true
+      },
+      {
+        "word": "one",
+        "time": 11.952208333333333,
+        "recognized": true
+      },
+      {
+        "word": "tiny",
+        "time": 12.192208333333333,
+        "recognized": true
+      },
+      {
+        "word": "dot",
+        "time": 12.632208333333333,
+        "recognized": true
+      },
+      {
+        "word": "into",
+        "time": 13.072208333333332,
+        "recognized": true
+      },
+      {
+        "word": "a",
+        "time": 13.312208333333333,
+        "recognized": true
+      },
+      {
+        "word": "continuous",
+        "time": 13.512208333333334,
+        "recognized": true
+      },
+      {
+        "word": "line.",
+        "time": 14.272208333333333,
+        "recognized": true
+      }
+    ],
+    "end": 360,
+    "motion": "float",
+    "lesson": false,
+    "person": "female",
+    "outfit": "coral",
+    "talk": false
+  }
+]

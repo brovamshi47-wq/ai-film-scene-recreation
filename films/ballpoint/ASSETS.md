@@ -1,0 +1,6 @@
+# Ballpoint assets and provenance
+
+* The geometry, mechanical animation, heart path, camera choreography, shaders, paper texture, educational script, procedural music and effects are original repository work under its MIT license. The three Blender collections are reusable in other projects.
+* Narration uses the stock English LJ Speech high model via local Sherpa ONNX. Its training dataset is [public domain](https://keithito.com/LJ-Speech-Dataset/). No reference voice was cloned, sampled or used for synthesis. No trained model or font binary is bundled.
+* Captions use DejaVu Sans Bold. Speech timing uses Zipformer Small English. A separate local Whisper Tiny pass checked the clean narration. Blender, FFmpeg, OpenCV and the other software retain their respective licenses. See [studio dependencies](https://github.com/brovamshi47-wq/ai-film-scene-recreation/blob/ballpoint-v3.0/studio2/ASSETS.md).
+* The three user-provided clips were used privately to assess pacing and presentation. No clip excerpts, extracted stills, reference scripts, soundtracks, brands, character assets or complete scenes from them are included. The comparison image is a rerender of the original pen model in both passes.

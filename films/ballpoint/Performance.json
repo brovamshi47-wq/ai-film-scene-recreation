@@ -1,0 +1,23 @@
+{
+  "unit": "Linux process wall and CPU seconds, peak Linux RSS in KiB. Master time includes encode and decode QA. Excludes planning, review and packaging.",
+  "passes": [
+    {
+      "width": 360,
+      "frames": 360,
+      "elapsed": 10.2266478439999,
+      "cpu": 25.181652,
+      "rss_kib": 475956,
+      "device": "llvmpipe (LLVM 19.1.7, 256 bits)",
+      "master_seconds": 3.981365117999985
+    },
+    {
+      "width": 720,
+      "frames": 360,
+      "elapsed": 24.710564422999823,
+      "cpu": 66.976504,
+      "rss_kib": 413684,
+      "device": "llvmpipe (LLVM 19.1.7, 256 bits)",
+      "master_seconds": 10.610021956000082
+    }
+  ]
+}

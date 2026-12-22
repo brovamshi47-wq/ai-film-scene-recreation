@@ -1,0 +1,242 @@
+[
+  {
+    "word": "Your",
+    "time": 0.05408333333333333,
+    "recognized": true,
+    "frame": 2
+  },
+  {
+    "word": "pen",
+    "time": 0.2940833333333333,
+    "recognized": true,
+    "frame": 8
+  },
+  {
+    "word": "is",
+    "time": 0.4940833333333333,
+    "recognized": true,
+    "frame": 13
+  },
+  {
+    "word": "painting",
+    "time": 0.7340833333333334,
+    "recognized": true,
+    "frame": 19
+  },
+  {
+    "word": "with",
+    "time": 1.2540833333333332,
+    "recognized": true,
+    "frame": 31
+  },
+  {
+    "word": "a",
+    "time": 1.4140833333333334,
+    "recognized": true,
+    "frame": 35
+  },
+  {
+    "word": "ball.",
+    "time": 1.7329833333333333,
+    "recognized": false,
+    "frame": 43
+  },
+  {
+    "word": "Look",
+    "time": 2.2449791666666665,
+    "recognized": false,
+    "frame": 55
+  },
+  {
+    "word": "inside",
+    "time": 2.6049791666666664,
+    "recognized": false,
+    "frame": 64
+  },
+  {
+    "word": "the",
+    "time": 2.9649791666666667,
+    "recognized": true,
+    "frame": 72
+  },
+  {
+    "word": "tip.",
+    "time": 3.2697791666666665,
+    "recognized": false,
+    "frame": 79
+  },
+  {
+    "word": "Ink",
+    "time": 3.7677916666666667,
+    "recognized": true,
+    "frame": 91
+  },
+  {
+    "word": "from",
+    "time": 4.047791666666667,
+    "recognized": true,
+    "frame": 98
+  },
+  {
+    "word": "the",
+    "time": 4.207791666666667,
+    "recognized": true,
+    "frame": 102
+  },
+  {
+    "word": "tube",
+    "time": 4.427791666666667,
+    "recognized": false,
+    "frame": 107
+  },
+  {
+    "word": "coats",
+    "time": 4.6477916666666665,
+    "recognized": true,
+    "frame": 113
+  },
+  {
+    "word": "one",
+    "time": 5.167791666666666,
+    "recognized": true,
+    "frame": 125
+  },
+  {
+    "word": "side.",
+    "time": 5.487791666666666,
+    "recognized": true,
+    "frame": 133
+  },
+  {
+    "word": "As",
+    "time": 6.332375,
+    "recognized": true,
+    "frame": 153
+  },
+  {
+    "word": "you",
+    "time": 6.532375,
+    "recognized": true,
+    "frame": 158
+  },
+  {
+    "word": "write,",
+    "time": 6.772375,
+    "recognized": true,
+    "frame": 164
+  },
+  {
+    "word": "friction",
+    "time": 7.212375,
+    "recognized": true,
+    "frame": 174
+  },
+  {
+    "word": "spins",
+    "time": 7.772375,
+    "recognized": true,
+    "frame": 188
+  },
+  {
+    "word": "the",
+    "time": 8.292375,
+    "recognized": true,
+    "frame": 200
+  },
+  {
+    "word": "ball.",
+    "time": 8.532375,
+    "recognized": true,
+    "frame": 206
+  },
+  {
+    "word": "It",
+    "time": 9.1656875,
+    "recognized": true,
+    "frame": 221
+  },
+  {
+    "word": "rolls",
+    "time": 9.3256875,
+    "recognized": true,
+    "frame": 225
+  },
+  {
+    "word": "fresh",
+    "time": 9.725687500000001,
+    "recognized": true,
+    "frame": 234
+  },
+  {
+    "word": "ink",
+    "time": 10.045687500000001,
+    "recognized": false,
+    "frame": 242
+  },
+  {
+    "word": "onto",
+    "time": 10.3656875,
+    "recognized": false,
+    "frame": 250
+  },
+  {
+    "word": "the",
+    "time": 10.6856875,
+    "recognized": true,
+    "frame": 257
+  },
+  {
+    "word": "paper,",
+    "time": 10.9256875,
+    "recognized": true,
+    "frame": 263
+  },
+  {
+    "word": "turning",
+    "time": 11.632208333333333,
+    "recognized": true,
+    "frame": 280
+  },
+  {
+    "word": "one",
+    "time": 11.952208333333333,
+    "recognized": true,
+    "frame": 288
+  },
+  {
+    "word": "tiny",
+    "time": 12.192208333333333,
+    "recognized": true,
+    "frame": 294
+  },
+  {
+    "word": "dot",
+    "time": 12.632208333333333,
+    "recognized": true,
+    "frame": 304
+  },
+  {
+    "word": "into",
+    "time": 13.072208333333332,
+    "recognized": true,
+    "frame": 315
+  },
+  {
+    "word": "a",
+    "time": 13.312208333333333,
+    "recognized": true,
+    "frame": 320
+  },
+  {
+    "word": "continuous",
+    "time": 13.512208333333334,
+    "recognized": true,
+    "frame": 325
+  },
+  {
+    "word": "line.",
+    "time": 14.272208333333333,
+    "recognized": true,
+    "frame": 344
+  }
+]

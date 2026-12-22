@@ -1,0 +1,9 @@
+{
+  "topic": "ballpoint",
+  "card": "ballpoint",
+  "scope": "Mechanical model. No live literature retrieval.",
+  "assumptions": "Ball rolling without slip during straight stroke. Ink film and clearances exaggerated. The cutaway, rotating highlights and flow tracers are explanatory graphics. No fluid simulation.",
+  "principle": "A ball retained in a socket takes ink from the supply and transfers it to the writing surface as it turns.",
+  "radius_scene_units": 0.5,
+  "angle_radians_per_unit": 2.0
+}

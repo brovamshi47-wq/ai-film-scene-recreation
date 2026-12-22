@@ -2,6 +2,12 @@
 
 # AI Film Scene Recreation
 
+## Checkpoint 03 · Inside a ballpoint pen
+
+[Watch the original 15-second Short](https://github.com/brovamshi47-wq/ai-film-scene-recreation/releases/download/ballpoint-v3.0/Film.mp4) · [Get the project](https://github.com/brovamshi47-wq/ai-film-scene-recreation/releases/tag/ballpoint-v3.0) · [Benchmark report](films/ballpoint/BENCHMARK.md) · [Android and recovery guide](films/ballpoint/README.md)
+
+[![Camera-matched surface comparison](films/ballpoint/Comparison.jpg)](films/ballpoint/Comparison.jpg)
+
 ## Checkpoint 02 · AI Film Studio
 
 [Download the 30-second gravity Short](https://github.com/brovamshi47-wq/ai-film-scene-recreation/releases/tag/gravity-v2.0) · [Run from Android](https://github.com/brovamshi47-wq/ai-film-scene-recreation/actions/workflows/ai-film-studio.yml) · [Mobile guide and recovery](studio2/README.md)

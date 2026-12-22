@@ -1,4 +1,6 @@
-# AI Film Studio · Checkpoint 02
+# AI Film Studio
+
+[Checkpoint 03 and local benchmark guide](../films/ballpoint/README.md) · For the new macro lesson use **short**, **ballpoint**, English, **15 seconds** and no voice upload.
 
 [Open the Android controls](https://github.com/brovamshi47-wq/ai-film-scene-recreation/actions/workflows/ai-film-studio.yml) · [Download the gravity Short and project](https://github.com/brovamshi47-wq/ai-film-scene-recreation/releases/tag/gravity-v2.0) · [See the tested hosted job](https://github.com/brovamshi47-wq/ai-film-scene-recreation/actions/runs/50842178188)
 
@@ -15,7 +17,7 @@
 
 | Mode | Input | What it can currently make |
 |---|---|---|
-| short | gravity, heart or water | Original English lessons from curated text. The 30-second gravity lesson has custom motion and graphics. A numerical check uses Astropy constants. Other topics require a reviewed script in story mode. |
+| short | gravity, heart, water or ballpoint | Original English lessons from curated text. The 30-second gravity lesson has custom motion and graphics. A numerical check uses Astropy constants. Other topics require a reviewed script in story mode. |
 | story | English spoken script | Sentences trigger reusable shot templates by keyword. Give a character a clear action in each sentence. Try “We walk through a quiet forest. In a hospital, a doctor shows us how the heart pumps blood.” with 10 seconds. |
 | image | Public photo plus text or voice | An editable textured relief and camera move. Surface brightness estimates depth. The reverse side, hidden geometry and true scale are unknown. |
 | video | Public video plus text or voice | Detects cuts and measures flow, edges, face candidates and visible arm poses. Applies sampled motion to original template scenes. The comparison estimates brightness and framing differences. |

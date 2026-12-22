@@ -1,0 +1,50 @@
+{
+  "preview": {
+    "width": 360,
+    "height": 640,
+    "fps": 24,
+    "frames": 360,
+    "duration": 15.0,
+    "av_end_difference_ms": 0.0,
+    "audio_alignment_samples": 0,
+    "caption_rounding_max_ms": 20.542,
+    "recognized_words": 33,
+    "caption_words": 40,
+    "min_luma": 87.64751838235294,
+    "identical_downsampled_pairs": 1,
+    "lufs": -16.068203777516693,
+    "oversampled_peak": 0.9462343454360962,
+    "source": {
+      "source_peak": 0.6798073053359985,
+      "source_full_scale_samples": 0,
+      "duration": 15.0
+    },
+    "master_seconds": 3.981365117999985
+  },
+  "master": {
+    "width": 720,
+    "height": 1280,
+    "fps": 24,
+    "frames": 360,
+    "duration": 15.0,
+    "av_end_difference_ms": 0.0,
+    "audio_alignment_samples": 0,
+    "caption_rounding_max_ms": 20.542,
+    "recognized_words": 33,
+    "caption_words": 40,
+    "min_luma": 87.71337316176471,
+    "identical_downsampled_pairs": 0,
+    "lufs": -16.068203777516693,
+    "oversampled_peak": 0.9462343454360962,
+    "source": {
+      "source_peak": 0.6798073053359985,
+      "source_full_scale_samples": 0,
+      "duration": 15.0
+    },
+    "master_seconds": 10.610021956000082
+  },
+  "project": "Blender 5.0.1 reopened both scenes, six camera bindings, sound packed, no external textures needed. See Comparison.json for mechanical checks.",
+  "qa": "Preview frames 357 and 358 matched at reduced luma resolution during closing hold. No identical adjacent pairs by this test in master. Twelve master frames visually sampled plus transition and proof sheets.",
+  "narration": "Per-phrase automatic matching with seven interpolated word starts. Full clean voice independently transcribed by local Whisper tiny and checked against the text. Rounding tests frame placement against the timed plan only.",
+  "tests": "4 first-generation and 6 studio2 unit tests passed. Workflow lint passed."
+}
