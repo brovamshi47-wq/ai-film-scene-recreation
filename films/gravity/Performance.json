@@ -1,0 +1,87 @@
+{
+  "engine": "Blender Python 5.0.1 evaluated meshes with Mesa llvmpipe CPU via ModernGL. Four CPU threads. No GPU.",
+  "units": "seconds, total worker CPU seconds and KiB of peak resident memory. Stage peaks are not additive.",
+  "final_render": {
+    "seconds": 65.52760791800029,
+    "cpu": 168.953959,
+    "rss_kib": 569216
+  },
+  "final_master": {
+    "seconds": 41.259071152000615,
+    "cpu": 88.71792,
+    "rss_kib": 409920
+  },
+  "render_plus_final_master_wall_seconds": 106.787,
+  "rendered_frames_per_second": 10.988,
+  "preview_master": {
+    "seconds": 14.316301028999987,
+    "cpu": 22.246463,
+    "rss_kib": 376140
+  },
+  "all_render_passes_including_design_tests": [
+    {
+      "width": 360,
+      "frames": 9,
+      "elapsed": 2.537813298999936,
+      "cpu": 5.353453999999999,
+      "rss_kib": 532328,
+      "device": "llvmpipe (LLVM 19.1.7, 256 bits)"
+    },
+    {
+      "width": 360,
+      "frames": 9,
+      "elapsed": 2.593908389999797,
+      "cpu": 5.84707,
+      "rss_kib": 543800,
+      "device": "llvmpipe (LLVM 19.1.7, 256 bits)"
+    },
+    {
+      "width": 360,
+      "frames": 9,
+      "elapsed": 2.833533279999756,
+      "cpu": 6.381188999999999,
+      "rss_kib": 541276,
+      "device": "llvmpipe (LLVM 19.1.7, 256 bits)"
+    },
+    {
+      "width": 360,
+      "frames": 711,
+      "elapsed": 30.06777988900012,
+      "cpu": 79.297333,
+      "rss_kib": 526504,
+      "device": "llvmpipe (LLVM 19.1.7, 256 bits)"
+    },
+    {
+      "width": 360,
+      "frames": 9,
+      "elapsed": 2.8219748950000394,
+      "cpu": 6.25549,
+      "rss_kib": 544912,
+      "device": "llvmpipe (LLVM 19.1.7, 256 bits)"
+    },
+    {
+      "width": 360,
+      "frames": 269,
+      "elapsed": 16.706510707000234,
+      "cpu": 43.653694,
+      "rss_kib": 525432,
+      "device": "llvmpipe (LLVM 19.1.7, 256 bits)"
+    },
+    {
+      "width": 720,
+      "frames": 720,
+      "elapsed": 64.72424384900023,
+      "cpu": 168.738263,
+      "rss_kib": 564876,
+      "device": "llvmpipe (LLVM 19.1.7, 256 bits)"
+    }
+  ],
+  "earlier_720_encode_before_caption_and_level_adjustment": {
+    "seconds": 45.85721302900038,
+    "cpu": 240.61480500000002,
+    "rss_kib": 569216
+  },
+  "exclusions": "Planning, voice preparation, separate review, packaging and GitHub upload are outside the reported two-stage total.",
+  "final_output_bytes": 13311637,
+  "raw_frame_bytes": 206019688
+}

@@ -83,7 +83,7 @@ def research(out,topic,duration,online=False):
 
 def select(text,i):
     text=text.lower()
-    for group,terms in {'water':'ocean water splash sea lake underwater','globe':'planet space globe','spin':'spin earth equator',
+    for group,terms in {'underwater':'underwater reef fish','ocean':'ocean sea','water':'water splash lake','globe':'planet space globe','spin':'spin earth equator',
                         'bedroom':'bed house bedroom home','hospital':'hospital doctor','anatomy':'heart rib organ lung skeleton','lab':'laboratory lab',
                         'forest':'tree forest wood mountain','historical':'ancient history monument','vehicle':'car street road',
                         'aircraft':'plane aircraft flight','scale':'weigh scale'}.items():

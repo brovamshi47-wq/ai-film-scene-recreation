@@ -26,8 +26,8 @@ for f in frames:
     if path.exists() and 'build' not in sys.argv:
         try:
             with Image.open(path) as img:
-                img.verify()
-                if img.size==(width,height):continue
+                img.load()
+                if img.size==(width,height) and img.convert("L").getextrema()[1]>20:continue
         except Exception: pass
     tick=time.monotonic()
     image=renderer.draw(f)

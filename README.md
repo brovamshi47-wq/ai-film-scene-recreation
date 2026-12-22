@@ -2,13 +2,23 @@
 
 # AI Film Scene Recreation
 
+## Checkpoint 02 · AI Film Studio
+
+[Download the 30-second gravity Short](https://github.com/brovamshi47-wq/ai-film-scene-recreation/releases/tag/gravity-v2.0) · [Run from Android](https://github.com/brovamshi47-wq/ai-film-scene-recreation/actions/workflows/ai-film-studio.yml) · [Mobile guide and recovery](studio2/README.md)
+
+The hosted workflow accepts public inputs only. It defaults to a test without publication. Select **publish** for a public download. Keep personal recordings and private reference footage in a private workspace.
+
+[![Storyboard for the gravity thought experiment](films/gravity/Storyboard.jpg)](films/gravity/Film.mp4)
+
+## Checkpoint 01 · Astronaut
+
 [Run the CPU Film Studio](studio/README.md) to create an original 10-second astronaut Short with narration, subtitles and an editable Blender project.
 
 How I rebuilt a full movie battle scene as real 3D in Blender with AI: Claude as the director, GPT-6.3 Astra agents as the
 builders. 19 shots, a photoreal hero, thousands of soldiers, a desert storm, film grade, cloud render and full sound design,
 in about three days.
 
-This repo is not a pile of code. It is the **workflow**: what I used, the order I did things in, the rules the agents must
+The original guide below describes the **workflow**, including what I used, the order I did things in, the rules the agents must
 follow, and the checks that made the result look like a film instead of AI slop. Give it to your own agent and it will walk
 you through it.
 
@@ -60,4 +70,4 @@ against, enough data, and rules they could not break. Shots without a reference 
 All images are frames from my own render. Helicopter model: Mi-24D Hind by Ashley Aslett (CC BY 4.0).
 
 ## License
-MIT (see LICENSE). This repo contains no film footage, no paid assets and no models; bring your own.
+MIT (see LICENSE). The studio includes original demonstrations and reusable models. See [asset credits](studio2/ASSETS.md).

@@ -1,0 +1,19 @@
+{
+  "topic": "gravity",
+  "card": "gravity",
+  "source": "https://www.nasa.gov/learning-resources/for-kids-and-students/what-is-microgravity-grades-5-8/",
+  "scope": "Curated card. No live general fact checking.",
+  "radius_m": 6378100.0,
+  "sidereal_speed_rad_s": 7.29211514670698e-05,
+  "speed_m_s": 465.09839617211793,
+  "radial_gap_m": 0.42394386790692806,
+  "assumptions": "Initially stationary on equator, rigid rotating Earth, no air or other forces, negligible change in Earth orbit. Gap measured radially above surface. Time compressed in graphics.",
+  "sources": [
+    "https://raw.githubusercontent.com/astropy/astropy/main/astropy/constants/iau2015.py",
+    "https://raw.githubusercontent.com/astropy/astropy/main/astropy/coordinates/earth.py"
+  ],
+  "checked": [
+    "764430d977f841b67544628b1d147dd6d011122f0001b8a65982cde0dedcc1bc",
+    "2457f072c6a03fb55fa3c231d81b8fab228d3a9e807ca2b0c44475b52535dd0c"
+  ]
+}

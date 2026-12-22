@@ -1,0 +1,215 @@
+{
+  "status": "Demo verified",
+  "records": {
+    "short": {
+      "width": 720,
+      "height": 1280,
+      "fps": 24,
+      "frames": 720,
+      "duration": 30.0,
+      "av_end_difference_ms": 0.0,
+      "audio_alignment_samples": 0,
+      "caption_rounding_max_ms": 20.708,
+      "recognized_words": 64,
+      "caption_words": 72,
+      "min_luma": 44.935845588235296,
+      "identical_downsampled_pairs": 0,
+      "lufs": -16.10279045337251,
+      "oversampled_peak": 0.9363157153129578,
+      "source": {
+        "source_peak": 0.6798102855682373,
+        "source_full_scale_samples": 0,
+        "duration": 30.0
+      },
+      "master_seconds": 40.35459899899979
+    },
+    "preview": {
+      "width": 360,
+      "height": 640,
+      "fps": 24,
+      "frames": 720,
+      "duration": 30.0,
+      "av_end_difference_ms": 0.0,
+      "audio_alignment_samples": 0,
+      "caption_rounding_max_ms": 20.708,
+      "recognized_words": 64,
+      "caption_words": 72,
+      "min_luma": 44.93074448529412,
+      "identical_downsampled_pairs": 0,
+      "lufs": -16.10279045337251,
+      "oversampled_peak": 0.9363157153129578,
+      "source": {
+        "source_peak": 0.6798102855682373,
+        "source_full_scale_samples": 0,
+        "duration": 30.0
+      },
+      "master_seconds": 13.208111932000065
+    },
+    "story": {
+      "width": 360,
+      "height": 640,
+      "fps": 24,
+      "frames": 240,
+      "duration": 10.0,
+      "av_end_difference_ms": 0.0,
+      "audio_alignment_samples": 0,
+      "caption_rounding_max_ms": 19.458,
+      "recognized_words": 17,
+      "caption_words": 18,
+      "min_luma": 94.14356617647059,
+      "identical_downsampled_pairs": 0,
+      "lufs": -16.33242858956933,
+      "oversampled_peak": 0.8971557021141052,
+      "source": {
+        "source_peak": 0.6797692179679871,
+        "source_full_scale_samples": 0,
+        "duration": 10.0
+      },
+      "master_seconds": 3.3584025870004552
+    },
+    "image": {
+      "width": 360,
+      "height": 640,
+      "fps": 24,
+      "frames": 240,
+      "duration": 10.0,
+      "av_end_difference_ms": 0.0,
+      "audio_alignment_samples": 0,
+      "caption_rounding_max_ms": 19.438,
+      "recognized_words": 10,
+      "caption_words": 14,
+      "min_luma": 57.94935661764706,
+      "identical_downsampled_pairs": 0,
+      "lufs": -16.28575221230883,
+      "oversampled_peak": 0.9649078249931335,
+      "source": {
+        "source_peak": 0.6797177195549011,
+        "source_full_scale_samples": 0,
+        "duration": 10.0
+      },
+      "master_seconds": 3.536220865999894
+    },
+    "video": {
+      "width": 360,
+      "height": 640,
+      "fps": 24,
+      "frames": 240,
+      "duration": 10.0,
+      "av_end_difference_ms": 0.0,
+      "audio_alignment_samples": 0,
+      "caption_rounding_max_ms": 20.375,
+      "recognized_words": 8,
+      "caption_words": 13,
+      "min_luma": 83.39788602941177,
+      "identical_downsampled_pairs": 0,
+      "lufs": -18.06942710752073,
+      "oversampled_peak": 0.808730959892273,
+      "source": {
+        "source_peak": 0.6797969341278076,
+        "source_full_scale_samples": 0,
+        "duration": 10.0
+      },
+      "automatic_gain_correction": 0.81,
+      "master_seconds": 4.919495250000182
+    },
+    "voice M4A": {
+      "width": 360,
+      "height": 640,
+      "fps": 30,
+      "frames": 96,
+      "duration": 3.2,
+      "av_end_difference_ms": 0.0,
+      "audio_alignment_samples": 0,
+      "caption_rounding_max_ms": 13.333,
+      "recognized_words": 8,
+      "caption_words": 8,
+      "min_luma": 53.51217830882353,
+      "identical_downsampled_pairs": 0,
+      "lufs": -16.208984032459888,
+      "oversampled_peak": 0.878386378288269,
+      "source": {
+        "source_peak": 0.6747633814811707,
+        "source_full_scale_samples": 0,
+        "duration": 3.2
+      },
+      "master_seconds": 1.5236267439995572
+    },
+    "voice MP3": {
+      "width": 360,
+      "height": 640,
+      "fps": 30,
+      "frames": 96,
+      "duration": 3.2,
+      "av_end_difference_ms": 0.0,
+      "audio_alignment_samples": 0,
+      "caption_rounding_max_ms": 13.333,
+      "recognized_words": 8,
+      "caption_words": 8,
+      "min_luma": 53.52513786764706,
+      "identical_downsampled_pairs": 0,
+      "lufs": -16.20881190872926,
+      "oversampled_peak": 0.8746699690818787,
+      "source": {
+        "source_peak": 0.6443080902099609,
+        "source_full_scale_samples": 0,
+        "duration": 3.2
+      },
+      "master_seconds": 1.112071972999999
+    },
+    "voice WAV": {
+      "width": 360,
+      "height": 640,
+      "fps": 30,
+      "frames": 96,
+      "duration": 3.2,
+      "av_end_difference_ms": 0.0,
+      "audio_alignment_samples": 0,
+      "caption_rounding_max_ms": 13.333,
+      "recognized_words": 8,
+      "caption_words": 8,
+      "min_luma": 53.50482536764706,
+      "identical_downsampled_pairs": 0,
+      "lufs": -16.234847968147374,
+      "oversampled_peak": 0.8878621459007263,
+      "source": {
+        "source_peak": 0.6778564453125,
+        "source_full_scale_samples": 0,
+        "duration": 3.2
+      },
+      "master_seconds": 1.3118021439999978
+    },
+    "1080 WAV sample": {
+      "width": 1080,
+      "height": 1920,
+      "fps": 30,
+      "frames": 96,
+      "duration": 3.2,
+      "av_end_difference_ms": 0.0,
+      "audio_alignment_samples": 0,
+      "caption_rounding_max_ms": 13.333,
+      "recognized_words": 8,
+      "caption_words": 8,
+      "min_luma": 53.50018382352941,
+      "identical_downsampled_pairs": 0,
+      "lufs": -16.234847968147374,
+      "oversampled_peak": 0.8878621459007263,
+      "source": {
+        "source_peak": 0.6778564453125,
+        "source_full_scale_samples": 0,
+        "duration": 3.2
+      },
+      "master_seconds": 8.408959928000002
+    }
+  },
+  "frames_read_individually": {
+    "preview": 720,
+    "master": 720
+  },
+  "playback": "Both MP4s fully decoded with FFmpeg error checking. Nine shots reviewed as stills. No automated claim about every physical interaction.",
+  "project": "Standalone Blender 5.3.1 reopened Studio.blend outside the asset folder. 52 bones checked for finite transforms at all frames. Two packed textures and one packed sound. Cycles rendered a small test still for each shot. Library.blend reopened with 8 armatures.",
+  "sync": "End drift compares stream lengths. Lag compares decoded AAC and the mix via correlation. Rounding compares word timing plans with chosen frames, not human-reviewed spoken word alignment. 64 of 72 words matched ASR tokens. Eight word times were inferred. One detected time was shifted to avoid simultaneous highlights.",
+  "audio": "Oversampled peak uses 4x upsampling. Checks detect digital over-range, silence and decode failures, not every audible distortion. Format tests used a short extract of the generated English voice, not a personal recording.",
+  "tests": "4 original tests and 4 new tests passed. The local WAV rerun rendered 0 additional frames. Reference-video AAC overshoot was detected and corrected by reducing gain before a second encode.",
+  "github_test": "https://github.com/brovamshi47-wq/ai-film-scene-recreation/actions/runs/50842178188",
+  "scope": "The hosted smoke test was 10 seconds at 360p. The 720p demo was produced on the cloud CPU. Hindi and Telugu accuracy, long-form jobs and arbitrary topics were not validated."
+}

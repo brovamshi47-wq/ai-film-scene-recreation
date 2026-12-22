@@ -1,0 +1,21 @@
+name: Publish verified Checkpoint 02
+on: workflow_dispatch
+permissions:
+  contents: write
+jobs:
+  release:
+    if: github.event.repository.private == false && github.ref == 'refs/heads/main' && github.actor == github.repository_owner
+    timeout-minutes: 8
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          persist-credentials: false
+      - name: Verify assets and publish once
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          cd films/gravity
+          sha256sum --check SHA256SUMS
+          gh release create gravity-v2.0 --target "$GITHUB_SHA" --title "Checkpoint 02 · Five seconds without Earth's gravity" --notes-file RELEASE.md Film.mp4 Preview.mp4 Studio.blend Library.blend Library.jpg Timeline.json Captions.srt Storyboard.jpg Transcript.txt Words.json Research.json Verification.json Performance.json README.md ASSETS.md SHA256SUMS

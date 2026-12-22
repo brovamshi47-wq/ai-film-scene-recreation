@@ -1,0 +1,443 @@
+[
+  {
+    "kind": "globe",
+    "text": "What if Earth's gravity vanished for five seconds?",
+    "start": 1,
+    "words": [
+      {
+        "word": "What",
+        "time": 0.05316666666666667,
+        "recognized": false
+      },
+      {
+        "word": "if",
+        "time": 0.05316666666666667,
+        "recognized": true
+      },
+      {
+        "word": "Earth's",
+        "time": 0.4131666666666667,
+        "recognized": true
+      },
+      {
+        "word": "gravity",
+        "time": 0.8131666666666667,
+        "recognized": true
+      },
+      {
+        "word": "vanished",
+        "time": 1.3731666666666666,
+        "recognized": true
+      },
+      {
+        "word": "for",
+        "time": 1.8531666666666666,
+        "recognized": true
+      },
+      {
+        "word": "five",
+        "time": 2.093166666666667,
+        "recognized": true
+      },
+      {
+        "word": "seconds?",
+        "time": 2.4131666666666667,
+        "recognized": true
+      }
+    ],
+    "heard": "IF EARTH'S GRAVITY VANISHED FOR FIVE SECONDS",
+    "end": 80
+  },
+  {
+    "kind": "park",
+    "text": "Would you fly into space?",
+    "start": 81,
+    "words": [
+      {
+        "word": "Would",
+        "time": 3.379875,
+        "recognized": false
+      },
+      {
+        "word": "you",
+        "time": 3.5398750000000003,
+        "recognized": false
+      },
+      {
+        "word": "fly",
+        "time": 3.699875,
+        "recognized": true
+      },
+      {
+        "word": "into",
+        "time": 4.139875,
+        "recognized": true
+      },
+      {
+        "word": "space?",
+        "time": 4.499875,
+        "recognized": true
+      }
+    ],
+    "heard": "WE DO FLY INTO SPACE",
+    "end": 129
+  },
+  {
+    "kind": "scale",
+    "text": "No. But a scale would read zero.",
+    "start": 130,
+    "words": [
+      {
+        "word": "No.",
+        "time": 5.4270625,
+        "recognized": true
+      },
+      {
+        "word": "But",
+        "time": 5.6670625,
+        "recognized": true
+      },
+      {
+        "word": "a",
+        "time": 5.8670625,
+        "recognized": true
+      },
+      {
+        "word": "scale",
+        "time": 6.0270624999999995,
+        "recognized": true
+      },
+      {
+        "word": "would",
+        "time": 6.4270625,
+        "recognized": true
+      },
+      {
+        "word": "read",
+        "time": 6.6670625,
+        "recognized": true
+      },
+      {
+        "word": "zero.",
+        "time": 6.9870625,
+        "recognized": true
+      }
+    ],
+    "heard": "NO BUT A SCALE WOULD READ ZERO",
+    "end": 185
+  },
+  {
+    "kind": "spin",
+    "text": "Imagine Earth stays intact and keeps spinning.",
+    "start": 186,
+    "words": [
+      {
+        "word": "Imagine",
+        "time": 7.7565,
+        "recognized": false
+      },
+      {
+        "word": "Earth",
+        "time": 8.2765,
+        "recognized": true
+      },
+      {
+        "word": "stays",
+        "time": 8.5965,
+        "recognized": true
+      },
+      {
+        "word": "intact",
+        "time": 9.0365,
+        "recognized": true
+      },
+      {
+        "word": "and",
+        "time": 9.6365,
+        "recognized": true
+      },
+      {
+        "word": "keeps",
+        "time": 9.836500000000001,
+        "recognized": true
+      },
+      {
+        "word": "spinning.",
+        "time": 10.3165,
+        "recognized": true
+      }
+    ],
+    "heard": "THE MAD IN EARTH STAYS INTACT AND KEEPS SPINNING",
+    "end": 264
+  },
+  {
+    "kind": "path",
+    "text": "At the equator, you move east at roughly four hundred sixty-five meters per second.",
+    "start": 265,
+    "words": [
+      {
+        "word": "At",
+        "time": 11.072375,
+        "recognized": true
+      },
+      {
+        "word": "the",
+        "time": 11.152375,
+        "recognized": true
+      },
+      {
+        "word": "equator,",
+        "time": 11.312375,
+        "recognized": true
+      },
+      {
+        "word": "you",
+        "time": 11.872375,
+        "recognized": true
+      },
+      {
+        "word": "move",
+        "time": 12.072375,
+        "recognized": true
+      },
+      {
+        "word": "east",
+        "time": 12.312375,
+        "recognized": true
+      },
+      {
+        "word": "at",
+        "time": 12.632375,
+        "recognized": true
+      },
+      {
+        "word": "roughly",
+        "time": 12.832374999999999,
+        "recognized": true
+      },
+      {
+        "word": "four",
+        "time": 13.312375,
+        "recognized": true
+      },
+      {
+        "word": "hundred",
+        "time": 13.632375,
+        "recognized": true
+      },
+      {
+        "word": "sixty-five",
+        "time": 14.112375,
+        "recognized": false
+      },
+      {
+        "word": "meters",
+        "time": 14.592374999999999,
+        "recognized": true
+      },
+      {
+        "word": "per",
+        "time": 15.112375,
+        "recognized": true
+      },
+      {
+        "word": "second.",
+        "time": 15.312375,
+        "recognized": true
+      }
+    ],
+    "heard": "AT THE EQUATOR YOU MOVE EAST AT ROUGHLY FOUR HUNDRED SIXTY FIVE METERS PER SECOND",
+    "end": 386
+  },
+  {
+    "kind": "coast",
+    "text": "You keep moving straight while the ground curves away.",
+    "start": 387,
+    "words": [
+      {
+        "word": "You",
+        "time": 16.136375,
+        "recognized": false
+      },
+      {
+        "word": "keep",
+        "time": 16.216375,
+        "recognized": true
+      },
+      {
+        "word": "moving",
+        "time": 16.496375,
+        "recognized": true
+      },
+      {
+        "word": "straight",
+        "time": 16.896375000000003,
+        "recognized": true
+      },
+      {
+        "word": "while",
+        "time": 17.416375000000002,
+        "recognized": true
+      },
+      {
+        "word": "the",
+        "time": 17.576375000000002,
+        "recognized": true
+      },
+      {
+        "word": "ground",
+        "time": 17.776375,
+        "recognized": true
+      },
+      {
+        "word": "curves",
+        "time": 18.176375,
+        "recognized": true
+      },
+      {
+        "word": "away.",
+        "time": 18.696375,
+        "recognized": true
+      }
+    ],
+    "heard": "KEEP MOVING STRAIGHT WHILE THE GROUND CURVES AWAY",
+    "end": 461
+  },
+  {
+    "kind": "gap",
+    "text": "After five seconds, you rise just forty-two centimeters.",
+    "start": 462,
+    "words": [
+      {
+        "word": "After",
+        "time": 19.268875,
+        "recognized": true
+      },
+      {
+        "word": "five",
+        "time": 19.548875000000002,
+        "recognized": true
+      },
+      {
+        "word": "seconds,",
+        "time": 19.868875000000003,
+        "recognized": true
+      },
+      {
+        "word": "you",
+        "time": 20.508875,
+        "recognized": true
+      },
+      {
+        "word": "rise",
+        "time": 20.748875,
+        "recognized": true
+      },
+      {
+        "word": "just",
+        "time": 21.188875000000003,
+        "recognized": true
+      },
+      {
+        "word": "forty-two",
+        "time": 21.628875,
+        "recognized": false
+      },
+      {
+        "word": "centimeters.",
+        "time": 22.068875000000002,
+        "recognized": true
+      }
+    ],
+    "heard": "AFTER FIVE SECONDS YOU RISE JUST FORTY TWO CENTIMETERS",
+    "end": 556
+  },
+  {
+    "kind": "water",
+    "text": "Splashes would keep moving. Surface tension could still form droplets.",
+    "start": 557,
+    "words": [
+      {
+        "word": "Splashes",
+        "time": 23.210625,
+        "recognized": true
+      },
+      {
+        "word": "would",
+        "time": 23.810625,
+        "recognized": true
+      },
+      {
+        "word": "keep",
+        "time": 24.010625,
+        "recognized": true
+      },
+      {
+        "word": "moving.",
+        "time": 24.330625,
+        "recognized": true
+      },
+      {
+        "word": "Surface",
+        "time": 24.890625,
+        "recognized": true
+      },
+      {
+        "word": "tension",
+        "time": 25.370625,
+        "recognized": true
+      },
+      {
+        "word": "could",
+        "time": 25.890625,
+        "recognized": true
+      },
+      {
+        "word": "still",
+        "time": 26.090625,
+        "recognized": true
+      },
+      {
+        "word": "form",
+        "time": 26.330625,
+        "recognized": true
+      },
+      {
+        "word": "droplets.",
+        "time": 26.730625,
+        "recognized": true
+      }
+    ],
+    "heard": "SPLASHES WOULD KEEP MOVING SURFACE TENSION COULD STILL FORM DROPLETS",
+    "end": 666
+  },
+  {
+    "kind": "return",
+    "text": "Gravity returns. You land.",
+    "start": 667,
+    "words": [
+      {
+        "word": "Gravity",
+        "time": 27.786,
+        "recognized": true
+      },
+      {
+        "word": "returns.",
+        "time": 28.266000000000002,
+        "recognized": true
+      },
+      {
+        "word": "You",
+        "time": 28.786,
+        "recognized": false
+      },
+      {
+        "word": "land.",
+        "time": 29.306,
+        "recognized": true
+      }
+    ],
+    "heard": "GRAVITY RETURNS YOUR LAND",
+    "end": 720
+  }
+]

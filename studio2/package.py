@@ -14,6 +14,57 @@ for marker in s.timeline_markers:
     s.frame_set(marker.frame)
     assert s.camera==marker.camera
 s.frame_set(1)
+# Map longitude explicitly. A packed image alone does not create UVs.
+import math
+globe=bpy.data.objects['Earth'].data
+uv=globe.uv_layers.new(name='Geographic')
+for face in globe.polygons:
+    samples=[]
+    for idx in face.loop_indices:
+        x,y,z=globe.vertices[globe.loops[idx].vertex_index].co.normalized()
+        samples.append((.5+math.atan2(y,x)/math.tau,.5+math.asin(max(-1,min(1,z)))/math.pi))
+    crossing=max(u for u,v in samples)-min(u for u,v in samples)>.5
+    for idx,(u,v) in zip(face.loop_indices,samples):
+        uv.data[idx].uv=(u+1 if crossing and u<.5 else u,v)
+# Camera-visible star field in the orbital shots, sky in other shots.
+s.world.use_nodes=True
+tree=s.world.node_tree
+background=tree.nodes['Background']
+environment=tree.nodes.new('ShaderNodeTexEnvironment')
+environment.image=bpy.data.images.load(str(out/'sky.png'))
+switch=tree.nodes.new('ShaderNodeMixRGB')
+switch.inputs[1].default_value=(.32,.6,.91,1)
+tree.links.new(environment.outputs[0],switch.inputs[2])
+light=tree.nodes.new('ShaderNodeLightPath')
+mix=tree.nodes.new('ShaderNodeMixRGB')
+mix.inputs[1].default_value=(.29,.37,.51,1)
+tree.links.new(light.outputs['Is Camera Ray'],mix.inputs[0])
+tree.links.new(switch.outputs[0],mix.inputs[2])
+tree.links.new(mix.outputs[0],background.inputs[0])
+last=0
+for marker in sorted(s.timeline_markers,key=lambda m:m.frame):
+    for f,value in [(marker.frame-1,last),(marker.frame,float(marker.camera['stage']=='orbit'))]:
+        switch.inputs[0].default_value=value
+        switch.inputs[0].keyframe_insert(data_path='default_value',frame=f)
+        last=value
+s.frame_set(1)
+
+if '--library' in sys.argv:
+    s.name='Film Studio | Library'
+    for c in bpy.data.collections:
+        if c.objects: c.asset_mark()
+    bpy.data.texts.new('README').write('The timeline samples 15 sets. Each camera holds 48 frames. Append a named collection in your production copy. Environment origins are spaced apart to keep sets independent. Attribution and source terms are in ASSETS.md.')
+    bpy.data.texts.new('ASSETS.md').write(Path(__file__).with_name('ASSETS.md').read_text())
+    bpy.ops.file.pack_all()
+    for im in bpy.data.images:
+        if im.packed_file:im.filepath='//'+im.name
+    bpy.context.preferences.filepaths.save_version=0
+    bpy.ops.wm.save_as_mainfile(filepath=str(out/'Library.blend'),compress=True)
+    bpy.ops.wm.open_mainfile(filepath=str(out/'Library.blend'))
+    assert all(im.packed_file for im in bpy.data.images if im.source=='FILE')
+    print('Library verified',len(bpy.data.armatures),'rigs')
+    sys.exit(0)
+
 s.name='01 | Animation'
 edit=bpy.data.scenes.new('02 | Sound and text')
 edit.frame_end=s.frame_end

@@ -302,13 +302,13 @@ def environment(kind,seed=77):
             shape('Duvet',(1.4,1.21,.68),(1.67,1.61,.24),'469897')
             ball((1.4,2.3,.72),(1.12,.62,.27),'EFF4EB')
         if kind in ('hospital','lab'):
-            for size in [(.18,.11,.57),(.57,.11,.18)]:shape('Medical sign',(0,2.87,2.21),size,'D94437')
+            for size in [(.18,.11,.57),(.57,.11,.18)]:shape('Medical sign',(-.72,2.87,2.26),size,'D94437')
             for i in range(6): shape('Vial',(-1.35+i*.11,1.42,1.12),(.09,.09,.32),'159EAA','can')
             shape('Bench',(-1.12,1.5,.49),(1.5,.94,.94),'EFF4EB')
         if kind=='historical':
             for i in (-1,1):
-                shape('Column',(1.9*i,.8,1.62),(.49,.49,3.27),'EFE2BC','can')
-                shape('Capital',(1.9*i,.8,3.2),(.79,.79,.27),'F1D7AB')
+                shape('Column',(1.02*i,.8,1.62),(.49,.49,3.27),'EFE2BC','can')
+                shape('Capital',(1.02*i,.8,3.2),(.79,.79,.27),'F1D7AB')
         return
     forest=kind in ('forest','mountain')
     shape('Ground',(0,2,-.082),(50,48,.13),'549574' if forest else 'A3ACAA')
@@ -335,13 +335,28 @@ def environment(kind,seed=77):
     if not forest:
         shape('Planter',(0,3.1,.16),(13,.56,.39),'DED9C8')
         shape('Hedge',(0,3.2,.54),(13,.53,.59),'307759',bevel=.14)
-    if kind in ['vehicle','aircraft']:
-        shape('Cabin',(0,1,.82),(2.8,1.12,1),'E14634',bevel=.32)
-        ball((0,1,1.3),(2.17,1.06,.97),'285267')
+    if kind=='vehicle':
+        shape('Cabin',(0,1,.72),(2.8,1.12,.65),'E14634',bevel=.15)
+        shape('Glass',(0,1,1.15),(1.62,1.06,.54),'285267',bevel=.23)
+        shape('Roof',(0,1,1.421),(1.45,1.04,.06),'E14634')
         for sign in (-1,1):
-            shape('Wheel',(sign*.9,.53,.34),(.68,.68,.22),'182430','can',rot=(pi/2,0,0))
-            if kind=='aircraft':shape('Wing',(0,1+1.58*sign,1),(.85,3.18,.1),'ECEADA')
-        if kind=='aircraft':shape('Tail',(1.5,1,1.52),(.42,.14,1.4),'F78D22',rot=(0,.4,0))
+            shape('Pillar',(.21,1+sign*.531,1.22),(.065,.053,.42),'242431')
+            for x in (-.9,.9):
+                shape('Wheel',(x,1+sign*.53,.34),(.68,.68,.22),'182430','can',rot=(pi/2,0,0))
+                shape('Alloy',(x,1+sign*.65,.34),(.37,.37,.03),'9BABB3','can',rot=(pi/2,0,0))
+            shape('Headlight',(1.401,1+.32*sign,.75),(.03,.32,.11),'FFF8DA')
+    if kind=='aircraft':
+        fuselage=item('Airplane',p=(0,1,1.32))
+        ball((0,0,0),(3.6,.54,.58),'EBF2F8',fuselage,'Fuselage')
+        ball((.78,0,.183),(.83,.42,.33),'24455C',fuselage,'Cockpit')
+        for sign in (-1,1):
+            shape('Wing',(0,1.03*sign,0),(.62,2.12,.092),'E3EAF1',parent=fuselage,rot=(0,0,sign*.18))
+            ball((.16,.86*sign,-.16),(.79,.31,.31),'CC4E32',fuselage,'Engine')
+            shape('Intake',(.5,.86*sign,-.16),(.24,.24,.09),'213041','can',fuselage,(0,pi/2,0))
+            shape('Stabilizer',(-1.36,sign*.38,.12),(.32,.79,.063),'EE6A34',parent=fuselage)
+            for j in range(6):
+                ball((.39-.16*j,.25*sign,.082),(.088,.042,.084),'24455C',fuselage,'Porthole')
+        shape('Tail',(-1.33,0,.36),(.42,.08,.73),'F78D22',parent=fuselage,rot=(0,-.4,0))
 
 def globe(center):
     mat('234E96',0,0,1)
@@ -461,7 +476,7 @@ def build(out,plan,width,height,fps):
     for row in plan:
         a,b=row['start'],row['end']
         kind=row['kind']
-        if kind in ('lab','bedroom','hospital','historical','forest','vehicle','aircraft','anatomy','image','mountain','house','room'): continue
+        if kind in ('ocean','underwater','lab','bedroom','hospital','historical','forest','vehicle','aircraft','anatomy','image','mountain','house','room'): continue
         if kind in ('spin','globe','path'):
             stage('orbit')
             wide=kind=='globe'
@@ -478,7 +493,7 @@ def build(out,plan,width,height,fps):
         elif kind=='scale':
             stage('scale')
             camera(row,(200,0,0),(.29,-.69,1.39),(0,-.11,.1),48,(-.08,-.55,.99),(0,-.17,.1),-5)
-        elif kind in ('water','ocean','underwater'):
+        elif kind=='water':
             stage('water')
             camera(row,(300,0,0),(-.68,-1.9,.93),(0,0,.49),42,(.69,-1.64,.61),(0,0,.55),-4)
             for q in range(9):
@@ -493,7 +508,7 @@ def build(out,plan,width,height,fps):
             stage('city')
             if kind=='gap':
                 camera(row,(0,0,0),(-.42,-1.73,.35),(0,0,.33),58,(-.29,-1.72,.45),(0,0,.42),2)
-            elif kind=='park':
+            elif kind=='park' and row.get('motion','float')=='float':
                 camera(row,(0,0,0),(.39,-1.76,1.38),(0,0,1.26),51,(-.15,-1.49,1.53),(0,0,1.29),-4)
             elif kind=='return':
                 camera(row,(0,0,0),(-1.7,-3.64,1.42),(0,0,.94),46,(.3,-3.25,1.2),(0,0,.87),3)

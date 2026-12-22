@@ -1,0 +1,435 @@
+[
+  {
+    "word": "What",
+    "time": 0.05316666666666667,
+    "recognized": false,
+    "frame": 2
+  },
+  {
+    "word": "if",
+    "time": 0.20316666666666666,
+    "recognized": true,
+    "timing_adjusted": true,
+    "frame": 6
+  },
+  {
+    "word": "Earth's",
+    "time": 0.4131666666666667,
+    "recognized": true,
+    "frame": 11
+  },
+  {
+    "word": "gravity",
+    "time": 0.8131666666666667,
+    "recognized": true,
+    "frame": 21
+  },
+  {
+    "word": "vanished",
+    "time": 1.3731666666666666,
+    "recognized": true,
+    "frame": 34
+  },
+  {
+    "word": "for",
+    "time": 1.8531666666666666,
+    "recognized": true,
+    "frame": 45
+  },
+  {
+    "word": "five",
+    "time": 2.093166666666667,
+    "recognized": true,
+    "frame": 51
+  },
+  {
+    "word": "seconds?",
+    "time": 2.4131666666666667,
+    "recognized": true,
+    "frame": 59
+  },
+  {
+    "word": "Would",
+    "time": 3.379875,
+    "recognized": false,
+    "frame": 82
+  },
+  {
+    "word": "you",
+    "time": 3.5398750000000003,
+    "recognized": false,
+    "frame": 86
+  },
+  {
+    "word": "fly",
+    "time": 3.699875,
+    "recognized": true,
+    "frame": 90
+  },
+  {
+    "word": "into",
+    "time": 4.139875,
+    "recognized": true,
+    "frame": 100
+  },
+  {
+    "word": "space?",
+    "time": 4.499875,
+    "recognized": true,
+    "frame": 109
+  },
+  {
+    "word": "No.",
+    "time": 5.4270625,
+    "recognized": true,
+    "frame": 131
+  },
+  {
+    "word": "But",
+    "time": 5.6670625,
+    "recognized": true,
+    "frame": 137
+  },
+  {
+    "word": "a",
+    "time": 5.8670625,
+    "recognized": true,
+    "frame": 142
+  },
+  {
+    "word": "scale",
+    "time": 6.0270624999999995,
+    "recognized": true,
+    "frame": 146
+  },
+  {
+    "word": "would",
+    "time": 6.4270625,
+    "recognized": true,
+    "frame": 155
+  },
+  {
+    "word": "read",
+    "time": 6.6670625,
+    "recognized": true,
+    "frame": 161
+  },
+  {
+    "word": "zero.",
+    "time": 6.9870625,
+    "recognized": true,
+    "frame": 169
+  },
+  {
+    "word": "Imagine",
+    "time": 7.7565,
+    "recognized": false,
+    "frame": 187
+  },
+  {
+    "word": "Earth",
+    "time": 8.2765,
+    "recognized": true,
+    "frame": 200
+  },
+  {
+    "word": "stays",
+    "time": 8.5965,
+    "recognized": true,
+    "frame": 207
+  },
+  {
+    "word": "intact",
+    "time": 9.0365,
+    "recognized": true,
+    "frame": 218
+  },
+  {
+    "word": "and",
+    "time": 9.6365,
+    "recognized": true,
+    "frame": 232
+  },
+  {
+    "word": "keeps",
+    "time": 9.836500000000001,
+    "recognized": true,
+    "frame": 237
+  },
+  {
+    "word": "spinning.",
+    "time": 10.3165,
+    "recognized": true,
+    "frame": 249
+  },
+  {
+    "word": "At",
+    "time": 11.072375,
+    "recognized": true,
+    "frame": 267
+  },
+  {
+    "word": "the",
+    "time": 11.152375,
+    "recognized": true,
+    "frame": 269
+  },
+  {
+    "word": "equator,",
+    "time": 11.312375,
+    "recognized": true,
+    "frame": 272
+  },
+  {
+    "word": "you",
+    "time": 11.872375,
+    "recognized": true,
+    "frame": 286
+  },
+  {
+    "word": "move",
+    "time": 12.072375,
+    "recognized": true,
+    "frame": 291
+  },
+  {
+    "word": "east",
+    "time": 12.312375,
+    "recognized": true,
+    "frame": 296
+  },
+  {
+    "word": "at",
+    "time": 12.632375,
+    "recognized": true,
+    "frame": 304
+  },
+  {
+    "word": "roughly",
+    "time": 12.832374999999999,
+    "recognized": true,
+    "frame": 309
+  },
+  {
+    "word": "four",
+    "time": 13.312375,
+    "recognized": true,
+    "frame": 320
+  },
+  {
+    "word": "hundred",
+    "time": 13.632375,
+    "recognized": true,
+    "frame": 328
+  },
+  {
+    "word": "sixty-five",
+    "time": 14.112375,
+    "recognized": false,
+    "frame": 340
+  },
+  {
+    "word": "meters",
+    "time": 14.592374999999999,
+    "recognized": true,
+    "frame": 351
+  },
+  {
+    "word": "per",
+    "time": 15.112375,
+    "recognized": true,
+    "frame": 364
+  },
+  {
+    "word": "second.",
+    "time": 15.312375,
+    "recognized": true,
+    "frame": 368
+  },
+  {
+    "word": "You",
+    "time": 16.136375,
+    "recognized": false,
+    "frame": 388
+  },
+  {
+    "word": "keep",
+    "time": 16.216375,
+    "recognized": true,
+    "frame": 390
+  },
+  {
+    "word": "moving",
+    "time": 16.496375,
+    "recognized": true,
+    "frame": 397
+  },
+  {
+    "word": "straight",
+    "time": 16.896375000000003,
+    "recognized": true,
+    "frame": 407
+  },
+  {
+    "word": "while",
+    "time": 17.416375000000002,
+    "recognized": true,
+    "frame": 419
+  },
+  {
+    "word": "the",
+    "time": 17.576375000000002,
+    "recognized": true,
+    "frame": 423
+  },
+  {
+    "word": "ground",
+    "time": 17.776375,
+    "recognized": true,
+    "frame": 428
+  },
+  {
+    "word": "curves",
+    "time": 18.176375,
+    "recognized": true,
+    "frame": 437
+  },
+  {
+    "word": "away.",
+    "time": 18.696375,
+    "recognized": true,
+    "frame": 450
+  },
+  {
+    "word": "After",
+    "time": 19.268875,
+    "recognized": true,
+    "frame": 463
+  },
+  {
+    "word": "five",
+    "time": 19.548875000000002,
+    "recognized": true,
+    "frame": 470
+  },
+  {
+    "word": "seconds,",
+    "time": 19.868875000000003,
+    "recognized": true,
+    "frame": 478
+  },
+  {
+    "word": "you",
+    "time": 20.508875,
+    "recognized": true,
+    "frame": 493
+  },
+  {
+    "word": "rise",
+    "time": 20.748875,
+    "recognized": true,
+    "frame": 499
+  },
+  {
+    "word": "just",
+    "time": 21.188875000000003,
+    "recognized": true,
+    "frame": 510
+  },
+  {
+    "word": "forty-two",
+    "time": 21.628875,
+    "recognized": false,
+    "frame": 520
+  },
+  {
+    "word": "centimeters.",
+    "time": 22.068875000000002,
+    "recognized": true,
+    "frame": 531
+  },
+  {
+    "word": "Splashes",
+    "time": 23.210625,
+    "recognized": true,
+    "frame": 558
+  },
+  {
+    "word": "would",
+    "time": 23.810625,
+    "recognized": true,
+    "frame": 572
+  },
+  {
+    "word": "keep",
+    "time": 24.010625,
+    "recognized": true,
+    "frame": 577
+  },
+  {
+    "word": "moving.",
+    "time": 24.330625,
+    "recognized": true,
+    "frame": 585
+  },
+  {
+    "word": "Surface",
+    "time": 24.890625,
+    "recognized": true,
+    "frame": 598
+  },
+  {
+    "word": "tension",
+    "time": 25.370625,
+    "recognized": true,
+    "frame": 610
+  },
+  {
+    "word": "could",
+    "time": 25.890625,
+    "recognized": true,
+    "frame": 622
+  },
+  {
+    "word": "still",
+    "time": 26.090625,
+    "recognized": true,
+    "frame": 627
+  },
+  {
+    "word": "form",
+    "time": 26.330625,
+    "recognized": true,
+    "frame": 633
+  },
+  {
+    "word": "droplets.",
+    "time": 26.730625,
+    "recognized": true,
+    "frame": 643
+  },
+  {
+    "word": "Gravity",
+    "time": 27.786,
+    "recognized": true,
+    "frame": 668
+  },
+  {
+    "word": "returns.",
+    "time": 28.266000000000002,
+    "recognized": true,
+    "frame": 679
+  },
+  {
+    "word": "You",
+    "time": 28.786,
+    "recognized": false,
+    "frame": 692
+  },
+  {
+    "word": "land.",
+    "time": 29.306,
+    "recognized": true,
+    "frame": 704
+  }
+]

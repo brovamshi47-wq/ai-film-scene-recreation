@@ -65,21 +65,56 @@ def relief(path):
     tree.links.new(tex.outputs[0],tree.nodes['Principled BSDF'].inputs['Base Color'])
     return obj
 
+def marine(underwater):
+    """A wave field or a submerged reef, with independently animated marine life."""
+    import random
+    rng=random.Random(179)
+    if not underwater:
+        plane,drops=w.water((0,0,.22))
+        plane.scale=(4,4,1.6)
+        for drop,*_ in drops:drop.hide_render=True
+        for i in range(7):
+            w.shape('Island',(i*1.5-5,6,-.1),(3,3,rng.uniform(.8,2.6)),'447769','cone')
+        return plane
+    w.shape('Seabed',(0,0,-.15),(15,15,.3),'BFBC8E')
+    w.shape('Reef blue',(0,4,2),(15,.1,9),'076585')
+    for i in range(40):
+        x=rng.uniform(-4,4);y=rng.uniform(.4,3.3)
+        w.ball((x,y,.11),(1,.65,.54),rng.choice(['4A6863','397E8D','396676']),name='Rock')
+        for j in range(4):
+            w.beam((x,y,.2),(x+.25*sin(j),y+.1*cos(j),rng.uniform(.35,1.16)),
+                   .058,rng.choice(['EF7657','146D54','1EA699']),'Coral')
+    fish=w.item('Reef fish')
+    w.ball((0,0,0),(.59,.18,.3),'F5A623',fish,'Fish')
+    for sign in (-1,1):
+        w.ball((.185,.065*sign,.04),(.046,.028,.046),'112233',fish,'Eye')
+        w.ball((-.29,0,sign*.053),(.16,.04,.17),'F35727',fish,'Tail')
+    for x in [-.12,.014,.112]:
+        w.ball((x,0,0),(.05,.184,.309-.3*abs(x)),'FFF1B3',fish,'Marking')
+    return fish
+
+
 def extra(plan,out):
     places={}
     for row in plan:
         kind=row['kind']
-        if kind not in ['lab','bedroom','hospital','historical','forest','vehicle','aircraft','anatomy','image','mountain','house','room']:continue
+        if kind not in ['ocean','underwater','lab','bedroom','hospital','historical','forest','vehicle','aircraft','anatomy','image','mountain','house','room']:continue
         if kind not in places:
             w.stage(kind)
             root=w.item('Set origin')
             anchor=400+65*len(places)
             rig=None; heart=None
-            if kind=='anatomy':heart=anatomy()
+            if kind in ('ocean','underwater'):heart=marine(kind=='underwater')
+            elif kind=='anatomy':heart=anatomy()
             elif kind=='image':relief(out/'reference.png')
             else:
                 w.environment(kind)
-                rig=w.human(row.get('person','female')=='female',row.get('outfit','blue'))
+                if kind not in ('vehicle','aircraft'):
+                    rig=w.human(row.get('person','female')=='female',row.get('outfit','blue'))
+                    if row.get('motion')=='sit':
+                        w.shape('Seat',(0,.06,.335),(.44,.42,.074),'894C33')
+                        for side in (-1,1):
+                            w.beam((.174*side,0,.326),(.174*side,0,0),.057,'744231','Chair leg')
             for ob in list(bpy.data.collections[kind].objects):
                 if not ob.parent and ob!=root:ob.parent=root
             root.location.x=anchor
@@ -88,7 +123,22 @@ def extra(plan,out):
         w.stage(kind)
         a,b=row['start'],row['end']
         focus=(0,0,1.1)
-        if kind=='anatomy':
+        if kind in ('ocean','underwater'):
+            w.camera(row,(anchor,0,0),(-.44,-2.94,1.36),(0,0,.94),43,(.54,-2.71,1.07),(0,0,1.02))
+            for j in range(17):
+                f=round(a+(b-a)*j/16)
+                if kind=='underwater':
+                    w.key(heart,f,(-.54+j*.068,-.2,1.14+.08*sin(j*.76)),(0,.1*sin(j),.17*cos(2*j)))
+                else:
+                    for n,key in enumerate(list(heart.data.shape_keys.key_blocks)[1:]):
+                        key.value=float(n==j%5)
+                        key.keyframe_insert(data_path='value',frame=f)
+        elif kind in ('vehicle','aircraft'):
+            if kind=='aircraft':
+                w.camera(row,(anchor,0,0),(6,-6,4.5),(0,1,1.32),36,(2.9,-6.7,3.8),(0,1,1.32))
+            else:
+                w.camera(row,(anchor,0,0),(4,-7,3.4),(0,1,.9),43,(-1,-6.6,2.9),(0,1,.93))
+        elif kind=='anatomy':
             w.camera(row,(anchor,0,0),(-.55,-2,.97),focus,45,(.31,-1.16,1.33),focus)
             for f in range(a,b+1,2):
                 k=1+.108*max(0,sin(2*pi*1.2*f/bpy.context.scene.render.fps))**3
@@ -96,7 +146,8 @@ def extra(plan,out):
         elif kind=='image':
             w.camera(row,(anchor,0,0),(-1.25,-6,1.42),focus,46,(1.08,-5.42,1.22),focus)
         else:
-            w.camera(row,(anchor,0,0),(-1.01,-3.6,1.48),focus,44,(.74,-3.28,1.13),focus)
+            lens=32 if kind in ('historical','house','hospital','bedroom','lab') else 40
+            w.camera(row,(anchor,0,0),(-1.01,-3.6,1.48),focus,lens,(.74,-3.28,1.13),focus)
             for j in range(17):
                 t=j/16
                 w.pose(rig,round(a+(b-a)*t),t,row.get('motion','float'),0,.18+.25*sin(t*pi),6*sin(t*4))
